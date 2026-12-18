@@ -1,0 +1,210 @@
+[
+  {
+    "path": "assets/effects/source-sheets/blades.png",
+    "skills": [
+      "iron-warrior-0",
+      "iron-warrior-1",
+      "iron-warrior-2",
+      "iron-warrior-3",
+      "swordsman-0",
+      "swordsman-1",
+      "swordsman-2",
+      "swordsman-3"
+    ]
+  },
+  {
+    "path": "assets/effects/source-sheets/twin-blades.png",
+    "skills": [
+      "hwarang-0",
+      "hwarang-1",
+      "hwarang-2",
+      "hwarang-3",
+      "swordsman-hwando-0",
+      "swordsman-hwando-1",
+      "swordsman-hwando-2",
+      "swordsman-hwando-3"
+    ]
+  },
+  {
+    "path": "assets/effects/source-sheets/spears.png",
+    "skills": [
+      "spearman-0",
+      "spearman-1",
+      "spearman-2",
+      "spearman-3",
+      "gaema-warrior-0",
+      "gaema-warrior-1",
+      "gaema-warrior-2",
+      "gaema-warrior-3"
+    ]
+  },
+  {
+    "path": "assets/effects/source-sheets/polearm-guard.png",
+    "skills": [
+      "woldo-warrior-0",
+      "woldo-warrior-1",
+      "woldo-warrior-2",
+      "woldo-warrior-3",
+      "royal-guard-0",
+      "royal-guard-1",
+      "royal-guard-2",
+      "royal-guard-3"
+    ]
+  },
+  {
+    "path": "assets/effects/source-sheets/bows.png",
+    "skills": [
+      "archer-0",
+      "archer-1",
+      "archer-2",
+      "archer-3",
+      "master-archer-0",
+      "master-archer-1",
+      "master-archer-2",
+      "master-archer-3"
+    ]
+  },
+  {
+    "path": "assets/effects/source-sheets/crossbows.png",
+    "skills": [
+      "mounted-archer-0",
+      "mounted-archer-1",
+      "mounted-archer-2",
+      "mounted-archer-3",
+      "crossbowman-0",
+      "crossbowman-1",
+      "crossbowman-2",
+      "crossbowman-3"
+    ]
+  },
+  {
+    "path": "assets/effects/source-sheets/guns.png",
+    "skills": [
+      "gunner-0",
+      "gunner-1",
+      "gunner-2",
+      "gunner-3",
+      "musketeer-0",
+      "musketeer-1",
+      "musketeer-2",
+      "musketeer-3"
+    ]
+  },
+  {
+    "path": "assets/effects/source-sheets/cannons.png",
+    "skills": [
+      "cannoneer-0",
+      "cannoneer-1",
+      "cannoneer-2",
+      "cannoneer-3",
+      "tiger-hunter-0",
+      "tiger-hunter-1",
+      "tiger-hunter-2",
+      "tiger-hunter-3"
+    ]
+  },
+  {
+    "path": "assets/effects/source-sheets/fists.png",
+    "skills": [
+      "martial-artist-0",
+      "martial-artist-1",
+      "martial-artist-2",
+      "martial-artist-3",
+      "fist-master-0",
+      "fist-master-1",
+      "fist-master-2",
+      "fist-master-3"
+    ]
+  },
+  {
+    "path": "assets/effects/source-sheets/kicks-earth.png",
+    "skills": [
+      "taekkyeon-0",
+      "taekkyeon-1",
+      "taekkyeon-2",
+      "taekkyeon-3",
+      "strongman-0",
+      "strongman-1",
+      "strongman-2",
+      "strongman-3"
+    ]
+  },
+  {
+    "path": "assets/effects/source-sheets/talismans.png",
+    "skills": [
+      "spellcaster-0",
+      "spellcaster-1",
+      "spellcaster-2",
+      "spellcaster-3",
+      "taoist-0",
+      "taoist-1",
+      "taoist-2",
+      "taoist-3"
+    ]
+  },
+  {
+    "path": "assets/effects/source-sheets/spirits.png",
+    "skills": [
+      "shaman-0",
+      "shaman-1",
+      "shaman-2",
+      "shaman-3",
+      "monk-0",
+      "monk-1",
+      "monk-2",
+      "monk-3"
+    ]
+  },
+  {
+    "path": "assets/effects/source-sheets/daggers.png",
+    "skills": [
+      "wanderer-0",
+      "wanderer-1",
+      "wanderer-2",
+      "wanderer-3",
+      "righteous-bandit-0",
+      "righteous-bandit-1",
+      "righteous-bandit-2",
+      "righteous-bandit-3"
+    ]
+  },
+  {
+    "path": "assets/effects/source-sheets/execution.png",
+    "skills": [
+      "assassin-0",
+      "assassin-1",
+      "assassin-2",
+      "assassin-3",
+      "executioner-0",
+      "executioner-1",
+      "executioner-2",
+      "executioner-3"
+    ]
+  },
+  {
+    "path": "assets/effects/source-sheets/drums.png",
+    "skills": [
+      "musician-0",
+      "musician-1",
+      "musician-2",
+      "musician-3",
+      "war-drummer-0",
+      "war-drummer-1",
+      "war-drummer-2",
+      "war-drummer-3"
+    ]
+  },
+  {
+    "path": "assets/effects/source-sheets/strings-janggu.png",
+    "skills": [
+      "geomungo-0",
+      "geomungo-1",
+      "geomungo-2",
+      "geomungo-3",
+      "janggu-0",
+      "janggu-1",
+      "janggu-2",
+      "janggu-3"
+    ]
+  }
+]

@@ -1,0 +1,3 @@
+/* Ordinary animals use physical behaviour only. No elemental shots or ally magic. */
+function assignPackRole(e,index){const slug=monsterType(e).slug;let role='melee';if(['wolf','wolf-dog','fox','lynx','leopard','black-panther'].includes(slug))role='flank';if(['boar','armored-boar'].includes(slug))role='charger';if(slug.includes('bear'))role='tank';if(['tiger','white-tiger','red-tiger','mountain-lord'].includes(slug))role='pouncer';e.role=role;e.roleCD=1.5+index*.2;if(role==='tank')e.hp=e.max=Math.round(e.max*1.25);e.name=monsterType(e).name}
+function roleSight(a,b){const d=packDistance(a,b),steps=Math.ceil(d/3);for(let i=1;i<steps;i++)if(!walkable(a.x+(b.x-a.x)*i/steps,a.y+(b.y-a.y)*i/steps))return false;return true}

@@ -1,0 +1,81 @@
+{
+  "generator": "built-in image generation",
+  "purpose": "original runtime location illustrations; not battlefield map replacements or archaeological reconstructions",
+  "assets": [
+    {
+      "id": "hunt-0",
+      "file": "hunt-0.png",
+      "sha256": "ac25196c20095f5f717dc7dbbfb40a573d46d376312c8f36b7db37d69c7a0c6c"
+    },
+    {
+      "id": "hunt-1",
+      "file": "hunt-1.png",
+      "sha256": "dcd06bf048f9c04f41bec6cfea1f462c564f7b4b97dbaa5c02d6d1822c531ef6"
+    },
+    {
+      "id": "hunt-2",
+      "file": "hunt-2.png",
+      "sha256": "eb68cc1678431ef145473ccb692c1125d1888c891a84fd0bf916db863828e7d2"
+    },
+    {
+      "id": "hunt-3",
+      "file": "hunt-3.png",
+      "sha256": "808935fb2a863efb7a6fcc98107bb3fbb4f0b0f7d0e4214d90f512fbb6b3c44b"
+    },
+    {
+      "id": "hunt-4",
+      "file": "hunt-4.png",
+      "sha256": "b2da5b2080e2f73f128877371655469327b03413ff9fc4c76996b8e3fa7fb7cf"
+    },
+    {
+      "id": "scenario-0",
+      "file": "scenario-0.png",
+      "sha256": "4ef836ef8f34b3438ca2923ccb4f06303c810f7143ebe58a29b9abb814f609d9"
+    },
+    {
+      "id": "scenario-1",
+      "file": "scenario-1.png",
+      "sha256": "58d44071cfdf017c1040e92554110dbe6bdca116b1d68f3a4ff5644afce2e342"
+    },
+    {
+      "id": "scenario-2",
+      "file": "scenario-2.png",
+      "sha256": "c9e4aa444a2c407fcb0439ff900dfa4a2849960b5f784f9dd5e49f02e5452fc6"
+    },
+    {
+      "id": "scenario-3",
+      "file": "scenario-3.png",
+      "sha256": "8488c7d58ec4ff7fcd072fc6e26714dd706315e639c0b0163730f3b9a874b135"
+    },
+    {
+      "id": "scenario-4",
+      "file": "scenario-4.png",
+      "sha256": "379701ffafd8af9a4d8e95b5614c4f7fdefa32e55ff98304fdefe0420ea9260c"
+    },
+    {
+      "id": "scenario-5",
+      "file": "scenario-5.png",
+      "sha256": "3b4347666b211ec746576170438d79382b2d6bddce7e9bbe88d139f1a33d470d"
+    },
+    {
+      "id": "scenario-6",
+      "file": "scenario-6.png",
+      "sha256": "e9417dd9dab3cabf8979880379e9fabbeb595c6bd679682115228427642819aa"
+    },
+    {
+      "id": "scenario-7",
+      "file": "scenario-7.png",
+      "sha256": "a1e6359aff263e03b9267ef6076ceafcf94a832cd9c3b1aad908d4843a816a22"
+    },
+    {
+      "id": "scenario-8",
+      "file": "scenario-8.png",
+      "sha256": "dd77077b79d308eeb65abaf553efb3fa923da520373458030c57c26b28bb8b79"
+    },
+    {
+      "id": "scenario-9",
+      "file": "scenario-9.png",
+      "sha256": "8497394f61c1fa83a1e32f37819048d072d5f155a887ac1b1025e1f549f062d2"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "auras": [
+    {
+      "name": "might",
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-7979bdd6-33a8-40cb-b033-25ca1634606a.png"
+    },
+    {
+      "name": "haste",
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-37c3b42c-8650-4c6d-b65f-903f8723b77f.png"
+    },
+    {
+      "name": "healing",
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-23de0545-fa2e-4df5-953f-cd2e504ba79c.png"
+    },
+    {
+      "name": "protection",
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-0a3bac71-d740-43f5-ade7-b5aa7da4bc88.png"
+    },
+    {
+      "name": "spirit",
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-f64e6670-4941-46fc-b4bb-2f879fdf9b32.png"
+    },
+    {
+      "name": "harmony",
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-b3b8e8b0-478b-49ae-a810-5a441342fc42.png"
+    }
+  ],
+  "prompts": [
+    {
+      "name": "protection",
+      "prompt": "Use case: stylized-concept. Asset type: actual transparent pixel RPG PERSISTENT AURA animation atlas. Exactly EIGHT consecutive looping frames in a precise FOUR COLUMN by TWO ROW grid, suggested1536x768. Subject: cyan jade defensive aura: thin protective dome outline, circular foot ring and four small shield-shaped sparks. This aura persists during a buff in a bright classic Korean quarter-view pixel RPG. NO character, body, weapon, enemies, scenery, UI, letters or numbers. Leave the CENTRAL BODY AREA TRANSPARENT so a separate sprite remains completely readable. Foot ring is a flattened quarter-view ellipse centered horizontally and at75% height in EACH CELL. All frames have identical registration, scale and foot anchor. Contain every pixel in its own cell with10% empty margins. Ring diameter65% of cell width. Crisp coarse pixel clusters with dark colored outlines and three-shade palette, no blur or photographic glow or gradients. Seamless continuous8-frame cycle: sparks slowly orbit clockwise, ring gently breathes in brightness without flashing, wisps drift upward at the outer edge. Frame8 flows back into frame1. A sustained looping aura, NOT a one-shot explosion, NOT fading to empty. ALL frames equally populated and consistent. True transparent alpha, no matte or checkerboard. No opaque central disk."
+    },
+    {
+      "name": "healing",
+      "prompt": "Use case: stylized-concept. Asset type: actual transparent pixel RPG PERSISTENT AURA animation atlas. Exactly EIGHT consecutive looping frames in a precise FOUR COLUMN by TWO ROW grid, suggested1536x768. Subject: pale green and warm ivory healing aura: lotus-petal ellipse at feet and tiny four-point glints rising along outer sides. This aura persists during a buff in a bright classic Korean quarter-view pixel RPG. NO character, body, weapon, enemies, scenery, UI, letters or numbers. Leave the CENTRAL BODY AREA TRANSPARENT so a separate sprite remains completely readable. Foot ring is a flattened quarter-view ellipse centered horizontally and at75% height in EACH CELL. All frames have identical registration, scale and foot anchor. Contain every pixel in its own cell with10% empty margins. Ring diameter65% of cell width. Crisp coarse pixel clusters with dark colored outlines and three-shade palette, no blur or photographic glow or gradients. Seamless continuous8-frame cycle: sparks slowly orbit clockwise, ring gently breathes in brightness without flashing, wisps drift upward at the outer edge. Frame8 flows back into frame1. A sustained looping aura, NOT a one-shot explosion, NOT fading to empty. ALL frames equally populated and consistent. True transparent alpha, no matte or checkerboard. No opaque central disk."
+    },
+    {
+      "name": "might",
+      "prompt": "Use case: stylized-concept. Asset type: actual transparent pixel RPG PERSISTENT AURA animation atlas. Exactly EIGHT consecutive looping frames in a precise FOUR COLUMN by TWO ROW grid, suggested1536x768. Subject: restrained crimson and gold battle aura: angular flame wisps rising from a bronze-gold foot ring, no opaque fire in the center. This aura persists during a buff in a bright classic Korean quarter-view pixel RPG. NO character, body, weapon, enemies, scenery, UI, letters or numbers. Leave the CENTRAL BODY AREA TRANSPARENT so a separate sprite remains completely readable. Foot ring is a flattened quarter-view ellipse centered horizontally and at75% height in EACH CELL. All frames have identical registration, scale and foot anchor. Contain every pixel in its own cell with10% empty margins. Ring diameter65% of cell width. Crisp coarse pixel clusters with dark colored outlines and three-shade palette, no blur or photographic glow or gradients. Seamless continuous8-frame cycle: sparks slowly orbit clockwise, ring gently breathes in brightness without flashing, wisps drift upward at the outer edge. Frame8 flows back into frame1. A sustained looping aura, NOT a one-shot explosion, NOT fading to empty. ALL frames equally populated and consistent. True transparent alpha, no matte or checkerboard. No opaque central disk."
+    },
+    {
+      "name": "haste",
+      "prompt": "Use case: stylized-concept. Asset type: actual transparent pixel RPG PERSISTENT AURA animation atlas. Exactly EIGHT consecutive looping frames in a precise FOUR COLUMN by TWO ROW grid, suggested1536x768. Subject: cyan and pale blue speed aura: two slim wind ribbons spiraling clockwise around an elliptical foot ring with small fast streaks. This aura persists during a buff in a bright classic Korean quarter-view pixel RPG. NO character, body, weapon, enemies, scenery, UI, letters or numbers. Leave the CENTRAL BODY AREA TRANSPARENT so a separate sprite remains completely readable. Foot ring is a flattened quarter-view ellipse centered horizontally and at75% height in EACH CELL. All frames have identical registration, scale and foot anchor. Contain every pixel in its own cell with10% empty margins. Ring diameter65% of cell width. Crisp coarse pixel clusters with dark colored outlines and three-shade palette, no blur or photographic glow or gradients. Seamless continuous8-frame cycle: sparks slowly orbit clockwise, ring gently breathes in brightness without flashing, wisps drift upward at the outer edge. Frame8 flows back into frame1. A sustained looping aura, NOT a one-shot explosion, NOT fading to empty. ALL frames equally populated and consistent. True transparent alpha, no matte or checkerboard. No opaque central disk."
+    },
+    {
+      "name": "spirit",
+      "prompt": "Use case: stylized-concept. Asset type: actual transparent pixel RPG PERSISTENT AURA animation atlas. Exactly EIGHT consecutive looping frames in a precise FOUR COLUMN by TWO ROW grid, suggested1536x768. Subject: lavender shaman spirit aura: ghostly fox-tail wisps orbiting a foot ring, two tiny ethereal fox masks on the outer perimeter. This aura persists during a buff in a bright classic Korean quarter-view pixel RPG. NO character, body, weapon, enemies, scenery, UI, letters or numbers. Leave the CENTRAL BODY AREA TRANSPARENT so a separate sprite remains completely readable. Foot ring is a flattened quarter-view ellipse centered horizontally and at75% height in EACH CELL. All frames have identical registration, scale and foot anchor. Contain every pixel in its own cell with10% empty margins. Ring diameter65% of cell width. Crisp coarse pixel clusters with dark colored outlines and three-shade palette, no blur or photographic glow or gradients. Seamless continuous8-frame cycle: sparks slowly orbit clockwise, ring gently breathes in brightness without flashing, wisps drift upward at the outer edge. Frame8 flows back into frame1. A sustained looping aura, NOT a one-shot explosion, NOT fading to empty. ALL frames equally populated and consistent. True transparent alpha, no matte or checkerboard. No opaque central disk."
+    },
+    {
+      "name": "harmony",
+      "prompt": "Use case: stylized-concept. Asset type: actual transparent pixel RPG PERSISTENT AURA animation atlas. Exactly EIGHT consecutive looping frames in a precise FOUR COLUMN by TWO ROW grid, suggested1536x768. Subject: jade teal and gold musical resonance aura: three thin elliptical sound-wave rings, short vibrating string-like rays and rhythmic golden sparks. This aura persists during a buff in a bright classic Korean quarter-view pixel RPG. NO character, body, weapon, enemies, scenery, UI, letters or numbers. Leave the CENTRAL BODY AREA TRANSPARENT so a separate sprite remains completely readable. Foot ring is a flattened quarter-view ellipse centered horizontally and at75% height in EACH CELL. All frames have identical registration, scale and foot anchor. Contain every pixel in its own cell with10% empty margins. Ring diameter65% of cell width. Crisp coarse pixel clusters with dark colored outlines and three-shade palette, no blur or photographic glow or gradients. Seamless continuous8-frame cycle: sparks slowly orbit clockwise, ring gently breathes in brightness without flashing, wisps drift upward at the outer edge. Frame8 flows back into frame1. A sustained looping aura, NOT a one-shot explosion, NOT fading to empty. ALL frames equally populated and consistent. True transparent alpha, no matte or checkerboard. No opaque central disk."
+    }
+  ],
+  "armor": {
+    "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-d5c52eed-e90d-4941-9192-0edbc8975887.png",
+    "prompt": "Actual modular EQUIPMENT PARTS atlas for a cute but restrained 2.5-head Korean pixel RPG character paper doll. EXACT FOUR COLUMNS and FOUR ROWS, sixteen isolated garment components on genuine transparent alpha, square1536x1536. Each cell contains ONE clothing piece, NOT a character and NOT an inventory icon. No head, no skin, no hands, no text, no border. All pieces consistent quarter view facing right, crisp coarse pixel clusters, charcoal outlines,3 shade ramps. COLUMN1: short sleeveless torso armor/jeogori body piece with open neck and waist, shaped for a narrow chibi torso. COLUMN2: ONE sleeve/forearm bracer, narrow vertical component. COLUMN3: ONE trouser leg/greave, narrow vertical component. COLUMN4: ONE small boot/shoe with toe pointing right. ROW1 light ivory and jade Korean cloth outfit. ROW2 warm brown leather hunter outfit. ROW3 navy blue and bronze lamellar military outfit. ROW4 dark steel and crimson heavy iron outfit. Keep the piece centered inside each cell with wide empty margins. Torso piece must NOT include arms or legs. Arm piece no hand, leg piece no foot, boot separate. These will actually be attached to separate animated body parts in the game, so clean useful silhouettes, not floating decorative emblems. No weapons, no helmets, no whole human figures. Truly transparent background, no checkerboard or shadows."
+  }
+}

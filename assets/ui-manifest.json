@@ -1,0 +1,57 @@
+{
+  "size": 96,
+  "grid": [
+    4,
+    3
+  ],
+  "files": [
+    {
+      "file": "town.png",
+      "index": 0
+    },
+    {
+      "file": "flag.png",
+      "index": 1
+    },
+    {
+      "file": "tree.png",
+      "index": 2
+    },
+    {
+      "file": "boss.png",
+      "index": 3
+    },
+    {
+      "file": "helmet.png",
+      "index": 4
+    },
+    {
+      "file": "chest.png",
+      "index": 5
+    },
+    {
+      "file": "attack.png",
+      "index": 6
+    },
+    {
+      "file": "dash.png",
+      "index": 7
+    },
+    {
+      "file": "potion.png",
+      "index": 8
+    },
+    {
+      "file": "auto.png",
+      "index": 9
+    },
+    {
+      "file": "stats.png",
+      "index": 10
+    },
+    {
+      "file": "skills.png",
+      "index": 11
+    }
+  ]
+}

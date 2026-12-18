@@ -1,0 +1,358 @@
+{
+  "results": [
+    {
+      "index": 0,
+      "classes": [
+        {
+          "slug": "swordsman",
+          "name": "검사"
+        },
+        {
+          "slug": "iron-warrior",
+          "name": "철갑무사"
+        },
+        {
+          "slug": "hwarang",
+          "name": "화랑"
+        },
+        {
+          "slug": "swordsman-hwando",
+          "name": "검객"
+        }
+      ],
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-8d5b836b-316a-41e3-909e-0a2478d7703a.png"
+    },
+    {
+      "index": 3,
+      "classes": [
+        {
+          "slug": "gunner",
+          "name": "포수"
+        },
+        {
+          "slug": "musketeer",
+          "name": "조총수"
+        },
+        {
+          "slug": "cannoneer",
+          "name": "화포장"
+        },
+        {
+          "slug": "tiger-hunter",
+          "name": "착호포수"
+        }
+      ],
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-bd461d20-82a6-4e13-af16-a8a4bfdf02e1.png"
+    },
+    {
+      "index": 1,
+      "classes": [
+        {
+          "slug": "spearman",
+          "name": "창병"
+        },
+        {
+          "slug": "gaema-warrior",
+          "name": "개마무사"
+        },
+        {
+          "slug": "woldo-warrior",
+          "name": "월도무사"
+        },
+        {
+          "slug": "royal-guard",
+          "name": "금군"
+        }
+      ],
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-6654a9da-ef4d-4edd-b33c-ffa89d2a25f5.png"
+    },
+    {
+      "index": 4,
+      "classes": [
+        {
+          "slug": "martial-artist",
+          "name": "무예가"
+        },
+        {
+          "slug": "fist-master",
+          "name": "권법가"
+        },
+        {
+          "slug": "taekkyeon",
+          "name": "택견꾼"
+        },
+        {
+          "slug": "strongman",
+          "name": "역사"
+        }
+      ],
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-ef8e555d-73cd-4f59-bfe3-a670cb2a6157.png"
+    },
+    {
+      "index": 2,
+      "classes": [
+        {
+          "slug": "archer",
+          "name": "궁수"
+        },
+        {
+          "slug": "master-archer",
+          "name": "신궁"
+        },
+        {
+          "slug": "mounted-archer",
+          "name": "궁기병"
+        },
+        {
+          "slug": "crossbowman",
+          "name": "쇠뇌병"
+        }
+      ],
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-9f11237b-8799-4fff-9a88-150bae78a342.png"
+    },
+    {
+      "index": 5,
+      "classes": [
+        {
+          "slug": "spellcaster",
+          "name": "술사"
+        },
+        {
+          "slug": "taoist",
+          "name": "도사"
+        },
+        {
+          "slug": "shaman",
+          "name": "무당"
+        },
+        {
+          "slug": "monk",
+          "name": "법승"
+        }
+      ],
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-df4bad33-c9f9-42a4-a8c1-06061c7cb7e1.png"
+    },
+    {
+      "index": 6,
+      "classes": [
+        {
+          "slug": "wanderer",
+          "name": "유랑객"
+        },
+        {
+          "slug": "righteous-bandit",
+          "name": "의적"
+        },
+        {
+          "slug": "assassin",
+          "name": "자객"
+        },
+        {
+          "slug": "executioner",
+          "name": "망나니"
+        }
+      ],
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-1f65cdcc-c0b1-4abf-a30f-8386a93b2bb5.png"
+    },
+    {
+      "index": 7,
+      "classes": [
+        {
+          "slug": "musician",
+          "name": "악공"
+        },
+        {
+          "slug": "war-drummer",
+          "name": "군악사"
+        },
+        {
+          "slug": "geomungo",
+          "name": "풍류객"
+        },
+        {
+          "slug": "janggu",
+          "name": "무악사"
+        }
+      ],
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-2cf8d783-4933-4a9b-a210-bbb4b00532f0.png"
+    }
+  ],
+  "prompts": [
+    {
+      "index": 0,
+      "prompt": "Use case: stylized-concept. Asset type: actual RPG SKILL ICON sprite atlas for a Korean fantasy pixel action game. Generate exactly SIXTEEN DISTINCT square icons in a precise FOUR COLUMN by FOUR ROW grid. Canvas square, suggested 1536x1536, each cell equal384x384, no gutters, each icon fills its own cell. These will be sliced and reduced to96x96 independent runtime PNG images and displayed inside circular buttons. Keep the main symbol within central75% of each cell so it reads when circle clipped. One clear large emblem per icon, coarse crisp pixel art with limited 3-tone shade ramps and charcoal outlines, bright steel/gold/fire/blue/jade/purple accents on deep dark teal backgrounds. Consistent readable classic Korean RPG art, NOT painterly, no blurry glow, no tiny clutter, no lettering, no numbers, no labels, no grid lines, no button mockup or screenshot, no UI border frame. All16 emblems must visually depict the specified skill rather than repeat the same sword or orb. A guard should show a shield, healing lotus or hand, buffs rising arrows or radiating drum rhythms, movement a boot or hoof with motion streaks, summons ghost fox, marks a target rune, area attacks a circular shockwave, ranged attacks the actual bow/crossbow/musket/cannon, Korean instruments drum/geomungo/hourglass janggu. No modern guns, no European armor. Four rows in EXACT order:\nROW 1 (검사): column 1: 연속베기 — 전방을 두 번 베기; column 2: 회전참 — 주변 원형 공격; column 3: 검막 — 4초 동안 받는 피해 35% 감소; column 4: 검기방출 — 넓고 긴 관통 검기\nROW 2 (철갑무사): column 1: 중압베기 — 전방 강타와 무력화; column 2: 지면분쇄 — 넓은 충격파와 밀치기; column 3: 철갑진군 — 피해를 줄이며 전진해 적 밀기; column 4: 천지분쇄 — 큰 범위 강타와 대량 무력화\nROW 3 (화랑): column 1: 쌍연참 — 쌍검으로 빠른 세 번 베기; column 2: 낙화선풍 — 이동하며 주변을 연속 베기; column 3: 화랑보 — 옆으로 회피하고 공격 속도 증가; column 4: 백화난무 — 주변 적 사이를 오가는 여섯 번 베기\nROW 4 (검객): column 1: 발도참 — 짧은 준비 뒤 강한 전방 베기; column 2: 급소찌르기 — 단일 적 정밀 타격과 치명타 강화; column 3: 유수보 — 피하며 다음 일격을 강화; column 4: 일섬 — 직선 돌파 후 주 표적에 강한 일격",
+      "classes": [
+        {
+          "slug": "swordsman",
+          "name": "검사"
+        },
+        {
+          "slug": "iron-warrior",
+          "name": "철갑무사"
+        },
+        {
+          "slug": "hwarang",
+          "name": "화랑"
+        },
+        {
+          "slug": "swordsman-hwando",
+          "name": "검객"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "prompt": "Use case: stylized-concept. Asset type: actual RPG SKILL ICON sprite atlas for a Korean fantasy pixel action game. Generate exactly SIXTEEN DISTINCT square icons in a precise FOUR COLUMN by FOUR ROW grid. Canvas square, suggested 1536x1536, each cell equal384x384, no gutters, each icon fills its own cell. These will be sliced and reduced to96x96 independent runtime PNG images and displayed inside circular buttons. Keep the main symbol within central75% of each cell so it reads when circle clipped. One clear large emblem per icon, coarse crisp pixel art with limited 3-tone shade ramps and charcoal outlines, bright steel/gold/fire/blue/jade/purple accents on deep dark teal backgrounds. Consistent readable classic Korean RPG art, NOT painterly, no blurry glow, no tiny clutter, no lettering, no numbers, no labels, no grid lines, no button mockup or screenshot, no UI border frame. All16 emblems must visually depict the specified skill rather than repeat the same sword or orb. A guard should show a shield, healing lotus or hand, buffs rising arrows or radiating drum rhythms, movement a boot or hoof with motion streaks, summons ghost fox, marks a target rune, area attacks a circular shockwave, ranged attacks the actual bow/crossbow/musket/cannon, Korean instruments drum/geomungo/hourglass janggu. No modern guns, no European armor. Four rows in EXACT order:\nROW 1 (창병): column 1: 연환찌르기 — 직선 세 번 찌르기; column 2: 횡소창 — 넓게 휘둘러 적 밀기; column 3: 장창수비 — 전방 공격 피해를 줄이며 버티기; column 4: 관통창 — 긴 직선의 적을 관통\nROW 2 (개마무사): column 1: 기창돌파 — 전진하며 창으로 찌르기; column 2: 철기횡단 — 긴 돌진으로 경로의 적 밀기; column 3: 기마정비 — 방해 효과 해제와 짧은 피해 감소; column 4: 철기돌격 — 넓은 경로를 연속 타격하며 돌진\nROW 3 (월도무사): column 1: 반월참 — 넓은 부채꼴 베기; column 2: 회풍월도 — 주변을 네 번 회전 공격; column 3: 끌어베기 — 작은 적을 앞으로 끌어모아 베기; column 4: 만월참 — 큰 원형 베기와 가장자리 추가 피해\nROW 4 (금군): column 1: 방패격 — 방패 타격과 기절; column 2: 수호진 — 자신에게 최대 체력 30% 보호막; column 3: 철벽반격 — 방어한 공격을 받아 강하게 반격; column 4: 왕성의 방벽 — 보호 영역과 주기적 충격파",
+      "classes": [
+        {
+          "slug": "spearman",
+          "name": "창병"
+        },
+        {
+          "slug": "gaema-warrior",
+          "name": "개마무사"
+        },
+        {
+          "slug": "woldo-warrior",
+          "name": "월도무사"
+        },
+        {
+          "slug": "royal-guard",
+          "name": "금군"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "prompt": "Use case: stylized-concept. Asset type: actual RPG SKILL ICON sprite atlas for a Korean fantasy pixel action game. Generate exactly SIXTEEN DISTINCT square icons in a precise FOUR COLUMN by FOUR ROW grid. Canvas square, suggested 1536x1536, each cell equal384x384, no gutters, each icon fills its own cell. These will be sliced and reduced to96x96 independent runtime PNG images and displayed inside circular buttons. Keep the main symbol within central75% of each cell so it reads when circle clipped. One clear large emblem per icon, coarse crisp pixel art with limited 3-tone shade ramps and charcoal outlines, bright steel/gold/fire/blue/jade/purple accents on deep dark teal backgrounds. Consistent readable classic Korean RPG art, NOT painterly, no blurry glow, no tiny clutter, no lettering, no numbers, no labels, no grid lines, no button mockup or screenshot, no UI border frame. All16 emblems must visually depict the specified skill rather than repeat the same sword or orb. A guard should show a shield, healing lotus or hand, buffs rising arrows or radiating drum rhythms, movement a boot or hoof with motion streaks, summons ghost fox, marks a target rune, area attacks a circular shockwave, ranged attacks the actual bow/crossbow/musket/cannon, Korean instruments drum/geomungo/hourglass janggu. No modern guns, no European armor. Four rows in EXACT order:\nROW 1 (궁수): column 1: 연속사격 — 표적에 빠른 화살 세 발; column 2: 부채살 — 전방으로 퍼지는 화살; column 3: 후퇴사격 — 뒤로 피하며 사격; column 4: 관통시 — 긴 관통 화살\nROW 2 (신궁): column 1: 집중사격 — 표적 하나를 정밀 사격; column 2: 약점표식 — 6초간 정밀 공격 피해를 높이는 표식; column 3: 고요한 호흡 — 사거리와 치명타 확률 증가; column 4: 천궁일시 — 준비 후 표적을 꿰뚫는 강한 한 발\nROW 3 (궁기병): column 1: 주행연사 — 이동하면서 네 발 사격; column 2: 선회시우 — 방향을 틀며 주변 화살 공격; column 3: 질풍질주 — 빠르게 이탈하고 이동 방해 저항; column 4: 질풍시우 — 달리며 가까운 적들에게 연속 사격\nROW 4 (쇠뇌병): column 1: 삼연노 — 빠른 쇠뇌 세 발; column 2: 관통노전 — 일렬로 늘어선 적 관통; column 3: 급속장전 — 평타와 연사기 속도 증가; column 4: 만발연노 — 여섯 번의 관통 화살 연사",
+      "classes": [
+        {
+          "slug": "archer",
+          "name": "궁수"
+        },
+        {
+          "slug": "master-archer",
+          "name": "신궁"
+        },
+        {
+          "slug": "mounted-archer",
+          "name": "궁기병"
+        },
+        {
+          "slug": "crossbowman",
+          "name": "쇠뇌병"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "prompt": "Use case: stylized-concept. Asset type: actual RPG SKILL ICON sprite atlas for a Korean fantasy pixel action game. Generate exactly SIXTEEN DISTINCT square icons in a precise FOUR COLUMN by FOUR ROW grid. Canvas square, suggested 1536x1536, each cell equal384x384, no gutters, each icon fills its own cell. These will be sliced and reduced to96x96 independent runtime PNG images and displayed inside circular buttons. Keep the main symbol within central75% of each cell so it reads when circle clipped. One clear large emblem per icon, coarse crisp pixel art with limited 3-tone shade ramps and charcoal outlines, bright steel/gold/fire/blue/jade/purple accents on deep dark teal backgrounds. Consistent readable classic Korean RPG art, NOT painterly, no blurry glow, no tiny clutter, no lettering, no numbers, no labels, no grid lines, no button mockup or screenshot, no UI border frame. All16 emblems must visually depict the specified skill rather than repeat the same sword or orb. A guard should show a shield, healing lotus or hand, buffs rising arrows or radiating drum rhythms, movement a boot or hoof with motion streaks, summons ghost fox, marks a target rune, area attacks a circular shockwave, ranged attacks the actual bow/crossbow/musket/cannon, Korean instruments drum/geomungo/hourglass janggu. No modern guns, no European armor. Four rows in EXACT order:\nROW 1 (포수): column 1: 화약탄 — 착탄 지점 작은 폭발; column 2: 산탄사격 — 가까운 전방에 강한 산탄; column 3: 연막회피 — 뒤로 피하며 명중을 방해하는 연막; column 4: 폭렬탄 — 착탄 지점에 넓은 폭발\nROW 2 (조총수): column 1: 연환사격 — 같은 적에게 세 번 사격; column 2: 도화선탄 — 표적을 맞힌 뒤 지연 폭발; column 3: 화약정비 — 장전 속도와 다음 공격 강화; column 4: 연환폭렬 — 주변 적에게 이어지는 연쇄 폭발\nROW 3 (화포장): column 1: 직사포 — 강한 직사 포탄; column 2: 산개포격 — 여러 적 위치에 분산 포격; column 3: 포진구축 — 정지 중 피해 감소와 공격 강화; column 4: 천자포격 — 큰 범위에 포격과 무력화\nROW 4 (착호포수): column 1: 추적탄 — 지정한 적을 정확히 사격; column 2: 급소포착 — 보스 약점을 드러내 후속 사격 강화; column 3: 덫놓기 — 적을 묶는 덫, 보스는 무력화 축적; column 4: 산군추살 — 표적 하나에게 강한 장총 사격",
+      "classes": [
+        {
+          "slug": "gunner",
+          "name": "포수"
+        },
+        {
+          "slug": "musketeer",
+          "name": "조총수"
+        },
+        {
+          "slug": "cannoneer",
+          "name": "화포장"
+        },
+        {
+          "slug": "tiger-hunter",
+          "name": "착호포수"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "prompt": "Use case: stylized-concept. Asset type: actual RPG SKILL ICON sprite atlas for a Korean fantasy pixel action game. Generate exactly SIXTEEN DISTINCT square icons in a precise FOUR COLUMN by FOUR ROW grid. Canvas square, suggested 1536x1536, each cell equal384x384, no gutters, each icon fills its own cell. These will be sliced and reduced to96x96 independent runtime PNG images and displayed inside circular buttons. Keep the main symbol within central75% of each cell so it reads when circle clipped. One clear large emblem per icon, coarse crisp pixel art with limited 3-tone shade ramps and charcoal outlines, bright steel/gold/fire/blue/jade/purple accents on deep dark teal backgrounds. Consistent readable classic Korean RPG art, NOT painterly, no blurry glow, no tiny clutter, no lettering, no numbers, no labels, no grid lines, no button mockup or screenshot, no UI border frame. All16 emblems must visually depict the specified skill rather than repeat the same sword or orb. A guard should show a shield, healing lotus or hand, buffs rising arrows or radiating drum rhythms, movement a boot or hoof with motion streaks, summons ghost fox, marks a target rune, area attacks a circular shockwave, ranged attacks the actual bow/crossbow/musket/cannon, Korean instruments drum/geomungo/hourglass janggu. No modern guns, no European armor. Four rows in EXACT order:\nROW 1 (무예가): column 1: 연환권 — 짧은 주먹 세 번; column 2: 붕권 — 전방 강타와 밀치기; column 3: 몸놀림 — 짧은 회피와 다음 공격 강화; column 4: 진각파 — 주변을 울리는 충격파\nROW 2 (권법가): column 1: 쇄도연권 — 단일 적에게 다섯 번 연타; column 2: 파갑권 — 강한 주먹과 방어 약화; column 3: 투기집중 — 명중할수록 공격 속도가 쌓임; column 4: 백열신권 — 여덟 번 연타와 마지막 강타\nROW 3 (택견꾼): column 1: 연각 — 전방 연속 발차기; column 2: 걸어넘기기 — 주변 적을 넘어뜨리기; column 3: 흘려피하기 — 공격을 흘리고 즉시 반격; column 4: 질풍연각 — 도약하며 네 번 발차기\nROW 4 (역사): column 1: 철퇴강타 — 강한 내려찍기와 경직; column 2: 대지울림 — 주변 충격파; column 3: 불굴 — 피해 감소와 상태 방해 저항; column 4: 파산격 — 강력한 강타와 대량 무력화",
+      "classes": [
+        {
+          "slug": "martial-artist",
+          "name": "무예가"
+        },
+        {
+          "slug": "fist-master",
+          "name": "권법가"
+        },
+        {
+          "slug": "taekkyeon",
+          "name": "택견꾼"
+        },
+        {
+          "slug": "strongman",
+          "name": "역사"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "prompt": "Use case: stylized-concept. Asset type: actual RPG SKILL ICON sprite atlas for a Korean fantasy pixel action game. Generate exactly SIXTEEN DISTINCT square icons in a precise FOUR COLUMN by FOUR ROW grid. Canvas square, suggested 1536x1536, each cell equal384x384, no gutters, each icon fills its own cell. These will be sliced and reduced to96x96 independent runtime PNG images and displayed inside circular buttons. Keep the main symbol within central75% of each cell so it reads when circle clipped. One clear large emblem per icon, coarse crisp pixel art with limited 3-tone shade ramps and charcoal outlines, bright steel/gold/fire/blue/jade/purple accents on deep dark teal backgrounds. Consistent readable classic Korean RPG art, NOT painterly, no blurry glow, no tiny clutter, no lettering, no numbers, no labels, no grid lines, no button mockup or screenshot, no UI border frame. All16 emblems must visually depict the specified skill rather than repeat the same sword or orb. A guard should show a shield, healing lotus or hand, buffs rising arrows or radiating drum rhythms, movement a boot or hoof with motion streaks, summons ghost fox, marks a target rune, area attacks a circular shockwave, ranged attacks the actual bow/crossbow/musket/cannon, Korean instruments drum/geomungo/hourglass janggu. No modern guns, no European armor. Four rows in EXACT order:\nROW 1 (술사): column 1: 화령부 — 불붙는 부적과 화상; column 2: 뇌격부 — 적 사이로 번지는 번개; column 3: 호신부 — 최대 체력 22% 보호막; column 4: 오행진 — 지정 범위를 지속 원소 공격\nROW 2 (도사): column 1: 화룡부 — 불꽃 부적이 직선 관통; column 2: 연쇄천뢰 — 여러 적을 잇는 번개; column 3: 빙결결계 — 주변 적을 느리게 하는 결계; column 4: 오행천뢰 — 넓은 영역에 연속 원소 타격\nROW 3 (무당): column 1: 신칼무 — 전방 베기와 저주; column 2: 수호령 — 12초 동안 함께 공격하는 신령; column 3: 액막이굿 — 방해 효과 해제와 약화 저항; column 4: 만신강림 — 강한 신령 소환과 주변 저주 공격\nROW 4 (법승): column 1: 법력탄 — 짧고 넓은 관통 법력; column 2: 금강법륜 — 주변을 도는 공격 법륜; column 3: 자비광 — 체력 25% 회복과 해로운 효과 정화; column 4: 금강결계 — 회복·보호와 공격을 겸하는 결계",
+      "classes": [
+        {
+          "slug": "spellcaster",
+          "name": "술사"
+        },
+        {
+          "slug": "taoist",
+          "name": "도사"
+        },
+        {
+          "slug": "shaman",
+          "name": "무당"
+        },
+        {
+          "slug": "monk",
+          "name": "법승"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "prompt": "Use case: stylized-concept. Asset type: actual RPG SKILL ICON sprite atlas for a Korean fantasy pixel action game. Generate exactly SIXTEEN DISTINCT square icons in a precise FOUR COLUMN by FOUR ROW grid. Canvas square, suggested 1536x1536, each cell equal384x384, no gutters, each icon fills its own cell. These will be sliced and reduced to96x96 independent runtime PNG images and displayed inside circular buttons. Keep the main symbol within central75% of each cell so it reads when circle clipped. One clear large emblem per icon, coarse crisp pixel art with limited 3-tone shade ramps and charcoal outlines, bright steel/gold/fire/blue/jade/purple accents on deep dark teal backgrounds. Consistent readable classic Korean RPG art, NOT painterly, no blurry glow, no tiny clutter, no lettering, no numbers, no labels, no grid lines, no button mockup or screenshot, no UI border frame. All16 emblems must visually depict the specified skill rather than repeat the same sword or orb. A guard should show a shield, healing lotus or hand, buffs rising arrows or radiating drum rhythms, movement a boot or hoof with motion streaks, summons ghost fox, marks a target rune, area attacks a circular shockwave, ranged attacks the actual bow/crossbow/musket/cannon, Korean instruments drum/geomungo/hourglass janggu. No modern guns, no European armor. Four rows in EXACT order:\nROW 1 (유랑객): column 1: 기습베기 — 빠른 접근 베기; column 2: 비도투척 — 전방 여러 적에게 단검 투척; column 3: 그림자걸음 — 추적을 잠시 끊고 짧게 이동; column 4: 급습 — 표적에게 접근해 강한 일격\nROW 2 (의적): column 1: 쌍아참 — 두 단검으로 네 번 베기; column 2: 분영습격 — 분신이 여러 적을 동시에 공격; column 3: 탈출묘수 — 적 사이를 벗어나며 이동 강화; column 4: 천신분영 — 여섯 분신의 다중 대상 공격\nROW 3 (자객): column 1: 추혼비도 — 표적을 노리는 세 개의 암기; column 2: 살의표식 — 표적에 7초간 피해의 30% 축적; column 3: 무영보 — 회피 이동 후 다음 암기 강화; column 4: 무영살 — 축적한 표식 피해를 터뜨리는 일격\nROW 4 (망나니): column 1: 참수베기 — 체력 35% 이하 적에게 강한 베기; column 2: 혈풍참 — 주변의 적을 크게 베기; column 3: 광폭화 — 공속 강화, 처치 시 최대 4초 연장; column 4: 광란난무 — 연속 베기와 처치 연쇄 폭발",
+      "classes": [
+        {
+          "slug": "wanderer",
+          "name": "유랑객"
+        },
+        {
+          "slug": "righteous-bandit",
+          "name": "의적"
+        },
+        {
+          "slug": "assassin",
+          "name": "자객"
+        },
+        {
+          "slug": "executioner",
+          "name": "망나니"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "prompt": "Use case: stylized-concept. Asset type: actual RPG SKILL ICON sprite atlas for a Korean fantasy pixel action game. Generate exactly SIXTEEN DISTINCT square icons in a precise FOUR COLUMN by FOUR ROW grid. Canvas square, suggested 1536x1536, each cell equal384x384, no gutters, each icon fills its own cell. These will be sliced and reduced to96x96 independent runtime PNG images and displayed inside circular buttons. Keep the main symbol within central75% of each cell so it reads when circle clipped. One clear large emblem per icon, coarse crisp pixel art with limited 3-tone shade ramps and charcoal outlines, bright steel/gold/fire/blue/jade/purple accents on deep dark teal backgrounds. Consistent readable classic Korean RPG art, NOT painterly, no blurry glow, no tiny clutter, no lettering, no numbers, no labels, no grid lines, no button mockup or screenshot, no UI border frame. All16 emblems must visually depict the specified skill rather than repeat the same sword or orb. A guard should show a shield, healing lotus or hand, buffs rising arrows or radiating drum rhythms, movement a boot or hoof with motion streaks, summons ghost fox, marks a target rune, area attacks a circular shockwave, ranged attacks the actual bow/crossbow/musket/cannon, Korean instruments drum/geomungo/hourglass janggu. No modern guns, no European armor. Four rows in EXACT order:\nROW 1 (악공): column 1: 장단파 — 전방 음파; column 2: 울림고 — 주변 충격파; column 3: 흥겨운 장단 — 공격 속도 25% 증가; column 4: 대합주 — 넓은 음파와 공격 강화\nROW 2 (군악사): column 1: 진격고 — 전방 넓은 충격파; column 2: 대지울림 — 원형 충격파와 경직; column 3: 군율장단 — 공격 속도와 방해 저항 증가; column 4: 천둥고 — 세 번의 큰 충격파와 무력화\nROW 3 (풍류객): column 1: 청음파 — 관통 음파와 공명 축적; column 2: 공명격 — 공명을 소비해 주변 파동 발생; column 3: 유수선율 — 이동 연주와 적 방어 약화; column 4: 천현난무 — 관통 음파 연사 후 공명 폭발\nROW 4 (무악사): column 1: 엇장단 — 이동 방향의 짧은 범위 공격; column 2: 덩실걸음 — 도약하며 착지 공격; column 3: 신명장단 — 다른 스킬 대기 1.5초 감소와 순환 강화; column 4: 신명난무 — 이동 강화와 스킬 후 추가 장단 공격",
+      "classes": [
+        {
+          "slug": "musician",
+          "name": "악공"
+        },
+        {
+          "slug": "war-drummer",
+          "name": "군악사"
+        },
+        {
+          "slug": "geomungo",
+          "name": "풍류객"
+        },
+        {
+          "slug": "janggu",
+          "name": "무악사"
+        }
+      ]
+    }
+  ]
+}

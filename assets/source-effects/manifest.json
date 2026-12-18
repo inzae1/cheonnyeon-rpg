@@ -1,0 +1,234 @@
+{
+  "effects": [
+    {
+      "index": 0,
+      "effects": [
+        [
+          "slash",
+          "a crisp silver crescent sword slash sweeping left to right, one broad readable blade arc"
+        ],
+        [
+          "heavy",
+          "a heavy gold ground impact with angular rock shards spreading horizontally, no realistic smoke"
+        ]
+      ],
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-8c5cec32-4e24-4819-a63f-b30611b82664.png"
+    },
+    {
+      "index": 3,
+      "effects": [
+        [
+          "punch",
+          "a compact ivory gold fist impact burst with sharp short rays"
+        ],
+        [
+          "lightning",
+          "branching cyan white lightning bolts striking downward and chaining across center"
+        ]
+      ],
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-eb8c582d-9918-4bae-811f-c208b016af6a.png"
+    },
+    {
+      "index": 2,
+      "effects": [
+        [
+          "gunshot",
+          "a small orange musket muzzle flash and thin fast glowing bullet streak moving RIGHT"
+        ],
+        [
+          "explosion",
+          "a bold orange red pixel cannon explosion expanding into a circular burst"
+        ]
+      ],
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-96ca9603-0f24-408a-821e-5532d83316ca.png"
+    },
+    {
+      "index": 1,
+      "effects": [
+        [
+          "flurry",
+          "several crossing blue white dual sword slash streaks forming a fast flower like flurry"
+        ],
+        [
+          "arrow",
+          "a golden arrow and long bright narrow arrow trail shooting horizontally to the RIGHT"
+        ]
+      ],
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-8eff8175-b9b3-4859-a50c-b01a717181d7.png"
+    },
+    {
+      "index": 4,
+      "effects": [
+        [
+          "talisman",
+          "red orange flame curling around a golden Korean paper talisman, no readable writing"
+        ],
+        [
+          "shield",
+          "a jade cyan magical protective dome and shield crest, strong round silhouette"
+        ]
+      ],
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-50d9f39b-a0ea-4f08-9c7a-f5d178bd6638.png"
+    },
+    {
+      "index": 6,
+      "effects": [
+        [
+          "shadow",
+          "a violet diagonal dagger slash with two dark phantom silhouettes streaking across"
+        ],
+        [
+          "resonance",
+          "thin jade teal parallel sound waves radiating from a central string pluck"
+        ]
+      ],
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-c1fce0cf-f659-4560-a62e-e571b0c3c3b1.png"
+    },
+    {
+      "index": 5,
+      "effects": [
+        [
+          "heal",
+          "a warm pale green lotus healing pulse with a rising plus shaped glint"
+        ],
+        [
+          "spirit",
+          "a pale blue lavender fox shaped spirit emerging from curling magical wisps"
+        ]
+      ],
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-8089f815-ec4d-4c03-8e98-b11240b20e33.png"
+    },
+    {
+      "index": 7,
+      "effects": [
+        [
+          "drum",
+          "thick concentric gold red ground shockwaves spreading horizontally from a drum beat"
+        ],
+        [
+          "rhythm",
+          "pink purple jade rhythmic musical energy ribbons bouncing in an S curve with small beat sparks"
+        ]
+      ],
+      "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-6820cbd8-bc3b-453d-9634-3c547461e867.png"
+    }
+  ],
+  "prompts": [
+    {
+      "index": 0,
+      "prompt": "Use case: stylized-concept. Asset type: transparent PIXEL ART COMBAT VFX ANIMATION ATLAS for an actual Korean fantasy RPG, NOT a screenshot. Create a square sheet in EXACTLY FOUR COLUMNS by FOUR ROWS, sixteen equal square cells, wide transparent empty margins inside each cell, no lines or labels. The top TWO ROWS are EIGHT sequential animation frames of effect A: a crisp silver crescent sword slash sweeping left to right, one broad readable blade arc. Read left to right row1 then row2. The bottom TWO ROWS are EIGHT sequential frames of effect B: a heavy gold ground impact with angular rock shards spreading horizontally, no realistic smoke. Read left to right row3 then row4. Each effect starts as a small bright seed in frame1, builds in frame2, reaches its striking PEAK in frame3, expands in frame4, trails in frame5, dissipates in frame6, a few fading pixels in frame7, almost empty in frame8. Maintain the same fixed center in all cells with fully contained energy and empty gutters, never bleed into adjacent cells. Sprite effects alone on true alpha background; NO characters, hands, enemies, terrain, UI buttons, icons, boxes, numbers, text, watermark. Crisp chunky classic Korean RPG pixel clusters, very hard pixel edges, 3 shade color ramps, little opaque sparkle particles, NO blurry gradients, NO photographic smoke, NO soft glow, NO checkered background. The two effects must be distinct, and each eight frame sequence must actually change from buildup through impact to dispersal. Keep bright pixels concentrated at center for readability over grass. Suggested1536x1536 canvas.",
+      "effects": [
+        [
+          "slash",
+          "a crisp silver crescent sword slash sweeping left to right, one broad readable blade arc"
+        ],
+        [
+          "heavy",
+          "a heavy gold ground impact with angular rock shards spreading horizontally, no realistic smoke"
+        ]
+      ]
+    },
+    {
+      "index": 1,
+      "prompt": "Use case: stylized-concept. Asset type: transparent PIXEL ART COMBAT VFX ANIMATION ATLAS for an actual Korean fantasy RPG, NOT a screenshot. Create a square sheet in EXACTLY FOUR COLUMNS by FOUR ROWS, sixteen equal square cells, wide transparent empty margins inside each cell, no lines or labels. The top TWO ROWS are EIGHT sequential animation frames of effect A: several crossing blue white dual sword slash streaks forming a fast flower like flurry. Read left to right row1 then row2. The bottom TWO ROWS are EIGHT sequential frames of effect B: a golden arrow and long bright narrow arrow trail shooting horizontally to the RIGHT. Read left to right row3 then row4. Each effect starts as a small bright seed in frame1, builds in frame2, reaches its striking PEAK in frame3, expands in frame4, trails in frame5, dissipates in frame6, a few fading pixels in frame7, almost empty in frame8. Maintain the same fixed center in all cells with fully contained energy and empty gutters, never bleed into adjacent cells. Sprite effects alone on true alpha background; NO characters, hands, enemies, terrain, UI buttons, icons, boxes, numbers, text, watermark. Crisp chunky classic Korean RPG pixel clusters, very hard pixel edges, 3 shade color ramps, little opaque sparkle particles, NO blurry gradients, NO photographic smoke, NO soft glow, NO checkered background. The two effects must be distinct, and each eight frame sequence must actually change from buildup through impact to dispersal. Keep bright pixels concentrated at center for readability over grass. Suggested1536x1536 canvas.",
+      "effects": [
+        [
+          "flurry",
+          "several crossing blue white dual sword slash streaks forming a fast flower like flurry"
+        ],
+        [
+          "arrow",
+          "a golden arrow and long bright narrow arrow trail shooting horizontally to the RIGHT"
+        ]
+      ]
+    },
+    {
+      "index": 2,
+      "prompt": "Use case: stylized-concept. Asset type: transparent PIXEL ART COMBAT VFX ANIMATION ATLAS for an actual Korean fantasy RPG, NOT a screenshot. Create a square sheet in EXACTLY FOUR COLUMNS by FOUR ROWS, sixteen equal square cells, wide transparent empty margins inside each cell, no lines or labels. The top TWO ROWS are EIGHT sequential animation frames of effect A: a small orange musket muzzle flash and thin fast glowing bullet streak moving RIGHT. Read left to right row1 then row2. The bottom TWO ROWS are EIGHT sequential frames of effect B: a bold orange red pixel cannon explosion expanding into a circular burst. Read left to right row3 then row4. Each effect starts as a small bright seed in frame1, builds in frame2, reaches its striking PEAK in frame3, expands in frame4, trails in frame5, dissipates in frame6, a few fading pixels in frame7, almost empty in frame8. Maintain the same fixed center in all cells with fully contained energy and empty gutters, never bleed into adjacent cells. Sprite effects alone on true alpha background; NO characters, hands, enemies, terrain, UI buttons, icons, boxes, numbers, text, watermark. Crisp chunky classic Korean RPG pixel clusters, very hard pixel edges, 3 shade color ramps, little opaque sparkle particles, NO blurry gradients, NO photographic smoke, NO soft glow, NO checkered background. The two effects must be distinct, and each eight frame sequence must actually change from buildup through impact to dispersal. Keep bright pixels concentrated at center for readability over grass. Suggested1536x1536 canvas.",
+      "effects": [
+        [
+          "gunshot",
+          "a small orange musket muzzle flash and thin fast glowing bullet streak moving RIGHT"
+        ],
+        [
+          "explosion",
+          "a bold orange red pixel cannon explosion expanding into a circular burst"
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "prompt": "Use case: stylized-concept. Asset type: transparent PIXEL ART COMBAT VFX ANIMATION ATLAS for an actual Korean fantasy RPG, NOT a screenshot. Create a square sheet in EXACTLY FOUR COLUMNS by FOUR ROWS, sixteen equal square cells, wide transparent empty margins inside each cell, no lines or labels. The top TWO ROWS are EIGHT sequential animation frames of effect A: a compact ivory gold fist impact burst with sharp short rays. Read left to right row1 then row2. The bottom TWO ROWS are EIGHT sequential frames of effect B: branching cyan white lightning bolts striking downward and chaining across center. Read left to right row3 then row4. Each effect starts as a small bright seed in frame1, builds in frame2, reaches its striking PEAK in frame3, expands in frame4, trails in frame5, dissipates in frame6, a few fading pixels in frame7, almost empty in frame8. Maintain the same fixed center in all cells with fully contained energy and empty gutters, never bleed into adjacent cells. Sprite effects alone on true alpha background; NO characters, hands, enemies, terrain, UI buttons, icons, boxes, numbers, text, watermark. Crisp chunky classic Korean RPG pixel clusters, very hard pixel edges, 3 shade color ramps, little opaque sparkle particles, NO blurry gradients, NO photographic smoke, NO soft glow, NO checkered background. The two effects must be distinct, and each eight frame sequence must actually change from buildup through impact to dispersal. Keep bright pixels concentrated at center for readability over grass. Suggested1536x1536 canvas.",
+      "effects": [
+        [
+          "punch",
+          "a compact ivory gold fist impact burst with sharp short rays"
+        ],
+        [
+          "lightning",
+          "branching cyan white lightning bolts striking downward and chaining across center"
+        ]
+      ]
+    },
+    {
+      "index": 4,
+      "prompt": "Use case: stylized-concept. Asset type: transparent PIXEL ART COMBAT VFX ANIMATION ATLAS for an actual Korean fantasy RPG, NOT a screenshot. Create a square sheet in EXACTLY FOUR COLUMNS by FOUR ROWS, sixteen equal square cells, wide transparent empty margins inside each cell, no lines or labels. The top TWO ROWS are EIGHT sequential animation frames of effect A: red orange flame curling around a golden Korean paper talisman, no readable writing. Read left to right row1 then row2. The bottom TWO ROWS are EIGHT sequential frames of effect B: a jade cyan magical protective dome and shield crest, strong round silhouette. Read left to right row3 then row4. Each effect starts as a small bright seed in frame1, builds in frame2, reaches its striking PEAK in frame3, expands in frame4, trails in frame5, dissipates in frame6, a few fading pixels in frame7, almost empty in frame8. Maintain the same fixed center in all cells with fully contained energy and empty gutters, never bleed into adjacent cells. Sprite effects alone on true alpha background; NO characters, hands, enemies, terrain, UI buttons, icons, boxes, numbers, text, watermark. Crisp chunky classic Korean RPG pixel clusters, very hard pixel edges, 3 shade color ramps, little opaque sparkle particles, NO blurry gradients, NO photographic smoke, NO soft glow, NO checkered background. The two effects must be distinct, and each eight frame sequence must actually change from buildup through impact to dispersal. Keep bright pixels concentrated at center for readability over grass. Suggested1536x1536 canvas.",
+      "effects": [
+        [
+          "talisman",
+          "red orange flame curling around a golden Korean paper talisman, no readable writing"
+        ],
+        [
+          "shield",
+          "a jade cyan magical protective dome and shield crest, strong round silhouette"
+        ]
+      ]
+    },
+    {
+      "index": 5,
+      "prompt": "Use case: stylized-concept. Asset type: transparent PIXEL ART COMBAT VFX ANIMATION ATLAS for an actual Korean fantasy RPG, NOT a screenshot. Create a square sheet in EXACTLY FOUR COLUMNS by FOUR ROWS, sixteen equal square cells, wide transparent empty margins inside each cell, no lines or labels. The top TWO ROWS are EIGHT sequential animation frames of effect A: a warm pale green lotus healing pulse with a rising plus shaped glint. Read left to right row1 then row2. The bottom TWO ROWS are EIGHT sequential frames of effect B: a pale blue lavender fox shaped spirit emerging from curling magical wisps. Read left to right row3 then row4. Each effect starts as a small bright seed in frame1, builds in frame2, reaches its striking PEAK in frame3, expands in frame4, trails in frame5, dissipates in frame6, a few fading pixels in frame7, almost empty in frame8. Maintain the same fixed center in all cells with fully contained energy and empty gutters, never bleed into adjacent cells. Sprite effects alone on true alpha background; NO characters, hands, enemies, terrain, UI buttons, icons, boxes, numbers, text, watermark. Crisp chunky classic Korean RPG pixel clusters, very hard pixel edges, 3 shade color ramps, little opaque sparkle particles, NO blurry gradients, NO photographic smoke, NO soft glow, NO checkered background. The two effects must be distinct, and each eight frame sequence must actually change from buildup through impact to dispersal. Keep bright pixels concentrated at center for readability over grass. Suggested1536x1536 canvas.",
+      "effects": [
+        [
+          "heal",
+          "a warm pale green lotus healing pulse with a rising plus shaped glint"
+        ],
+        [
+          "spirit",
+          "a pale blue lavender fox shaped spirit emerging from curling magical wisps"
+        ]
+      ]
+    },
+    {
+      "index": 6,
+      "prompt": "Use case: stylized-concept. Asset type: transparent PIXEL ART COMBAT VFX ANIMATION ATLAS for an actual Korean fantasy RPG, NOT a screenshot. Create a square sheet in EXACTLY FOUR COLUMNS by FOUR ROWS, sixteen equal square cells, wide transparent empty margins inside each cell, no lines or labels. The top TWO ROWS are EIGHT sequential animation frames of effect A: a violet diagonal dagger slash with two dark phantom silhouettes streaking across. Read left to right row1 then row2. The bottom TWO ROWS are EIGHT sequential frames of effect B: thin jade teal parallel sound waves radiating from a central string pluck. Read left to right row3 then row4. Each effect starts as a small bright seed in frame1, builds in frame2, reaches its striking PEAK in frame3, expands in frame4, trails in frame5, dissipates in frame6, a few fading pixels in frame7, almost empty in frame8. Maintain the same fixed center in all cells with fully contained energy and empty gutters, never bleed into adjacent cells. Sprite effects alone on true alpha background; NO characters, hands, enemies, terrain, UI buttons, icons, boxes, numbers, text, watermark. Crisp chunky classic Korean RPG pixel clusters, very hard pixel edges, 3 shade color ramps, little opaque sparkle particles, NO blurry gradients, NO photographic smoke, NO soft glow, NO checkered background. The two effects must be distinct, and each eight frame sequence must actually change from buildup through impact to dispersal. Keep bright pixels concentrated at center for readability over grass. Suggested1536x1536 canvas.",
+      "effects": [
+        [
+          "shadow",
+          "a violet diagonal dagger slash with two dark phantom silhouettes streaking across"
+        ],
+        [
+          "resonance",
+          "thin jade teal parallel sound waves radiating from a central string pluck"
+        ]
+      ]
+    },
+    {
+      "index": 7,
+      "prompt": "Use case: stylized-concept. Asset type: transparent PIXEL ART COMBAT VFX ANIMATION ATLAS for an actual Korean fantasy RPG, NOT a screenshot. Create a square sheet in EXACTLY FOUR COLUMNS by FOUR ROWS, sixteen equal square cells, wide transparent empty margins inside each cell, no lines or labels. The top TWO ROWS are EIGHT sequential animation frames of effect A: thick concentric gold red ground shockwaves spreading horizontally from a drum beat. Read left to right row1 then row2. The bottom TWO ROWS are EIGHT sequential frames of effect B: pink purple jade rhythmic musical energy ribbons bouncing in an S curve with small beat sparks. Read left to right row3 then row4. Each effect starts as a small bright seed in frame1, builds in frame2, reaches its striking PEAK in frame3, expands in frame4, trails in frame5, dissipates in frame6, a few fading pixels in frame7, almost empty in frame8. Maintain the same fixed center in all cells with fully contained energy and empty gutters, never bleed into adjacent cells. Sprite effects alone on true alpha background; NO characters, hands, enemies, terrain, UI buttons, icons, boxes, numbers, text, watermark. Crisp chunky classic Korean RPG pixel clusters, very hard pixel edges, 3 shade color ramps, little opaque sparkle particles, NO blurry gradients, NO photographic smoke, NO soft glow, NO checkered background. The two effects must be distinct, and each eight frame sequence must actually change from buildup through impact to dispersal. Keep bright pixels concentrated at center for readability over grass. Suggested1536x1536 canvas.",
+      "effects": [
+        [
+          "drum",
+          "thick concentric gold red ground shockwaves spreading horizontally from a drum beat"
+        ],
+        [
+          "rhythm",
+          "pink purple jade rhythmic musical energy ribbons bouncing in an S curve with small beat sparks"
+        ]
+      ]
+    }
+  ],
+  "corrected": {
+    "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-a97fe66d-a64e-41e0-b508-8e8617890ae4.png",
+    "prompt": "Edit this skill icon atlas. Preserve the entire 4x4 sheet and all fifteen other cells exactly. Change ONLY row TWO, column THREE (the armored charging warrior currently carrying a shield). Replace that cell with a Korean iron-armored warrior charging forward, gripping ONE huge TWO HANDED GREAT SWORD WITH BOTH HANDS in front of the body, red helmet plume and dust motion streaks, steel gold armor. Absolutely NO SHIELD anywhere in this cell. This is an offensive two handed sword damage dealer, not a shield guard. Keep deep teal background and the exact same crisp chunky pixel icon style and cell boundaries. Do not change any other cell, especially row1 column3 shield emblem, which is a separate skill."
+  }
+}

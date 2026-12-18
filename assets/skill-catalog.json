@@ -1,0 +1,2658 @@
+{
+  "swordsman": {
+    "name": "검사",
+    "base": 0,
+    "adv": -1,
+    "skills": [
+      {
+        "name": "잇기베기",
+        "cd": 4,
+        "desc": "한 적을 두 번 베고, 첫 타로 처치하면 가까운 다음 적에게 두 번째 타격.",
+        "aim": "enemy",
+        "reach": 55,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "swordsman",
+            "slot": 0
+          }
+        ],
+        "id": "swordsman-0",
+        "slot": 0,
+        "icon": "assets/skills/swordsman-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "칼길내기",
+        "cd": 7,
+        "desc": "전방을 넓게 베어 가까운 적을 밀어냅니다.",
+        "aim": "enemy",
+        "reach": 60,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "swordsman",
+            "slot": 1
+          }
+        ],
+        "id": "swordsman-1",
+        "slot": 1,
+        "icon": "assets/skills/swordsman-1.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "맞받는 칼",
+        "cd": 10,
+        "desc": "짧게 검을 세워 다음 공격을 막고 공격한 적에게 반격.",
+        "aim": "self",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "swordsman",
+            "slot": 2
+          }
+        ],
+        "id": "swordsman-2",
+        "slot": 2,
+        "icon": "assets/skills/swordsman-2.png",
+        "damageType": "physical",
+        "roleLabel": "물리·반격"
+      },
+      {
+        "name": "검로개척",
+        "cd": 18,
+        "desc": "관통 검기로 길을 연 뒤 전진. 넓은 마무리 베기로 전방 무리를 쓸어냅니다.",
+        "aim": "enemy",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "swordsman",
+            "slot": 3
+          }
+        ],
+        "id": "swordsman-3",
+        "slot": 3,
+        "icon": "assets/skills/swordsman-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "iron-warrior": {
+    "name": "철갑무사",
+    "base": 0,
+    "adv": 0,
+    "skills": [
+      {
+        "name": "대검선풍",
+        "cd": 7,
+        "desc": "2초 동안 이동 휠윈드. 적중 회전마다 압력 축적.",
+        "aim": "enemy",
+        "reach": 70,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "iron-warrior",
+            "slot": 0
+          }
+        ],
+        "id": "iron-warrior-0",
+        "slot": 0,
+        "icon": "assets/skills/iron-warrior-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "몰아베기",
+        "cd": 6,
+        "desc": "전방 적을 한 지점으로 밀어 모읍니다. 보스에게는 무력화.",
+        "aim": "enemy",
+        "reach": 70,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "iron-warrior",
+            "slot": 1
+          }
+        ],
+        "id": "iron-warrior-1",
+        "slot": 1,
+        "icon": "assets/skills/iron-warrior-1.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "철갑진군",
+        "cd": 10,
+        "desc": "이동 속도와 방해 저항 증가. 선풍 중에도 사용 가능.",
+        "aim": "self",
+        "reach": 71,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "iron-warrior",
+            "slot": 2
+          }
+        ],
+        "id": "iron-warrior-2",
+        "slot": 2,
+        "icon": "assets/skills/iron-warrior-2.png",
+        "damageType": "physical",
+        "roleLabel": "강화·방해 저항"
+      },
+      {
+        "name": "천지분쇄",
+        "cd": 18,
+        "desc": "압력을 모두 소모하는 대검 강타. 압력5에서 기본 공격력15배, 넓은 범위에 큰 무력화.",
+        "aim": "enemy",
+        "reach": 85,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "iron-warrior",
+            "slot": 3
+          }
+        ],
+        "id": "iron-warrior-3",
+        "slot": 3,
+        "icon": "assets/skills/iron-warrior-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "hwarang": {
+    "name": "화랑",
+    "base": 0,
+    "adv": 1,
+    "skills": [
+      {
+        "name": "꽃길쌍참",
+        "cd": 4,
+        "desc": "앞의 적을 베고 살아 있으면 마무리, 처치하면 가까운 다음 적에게 두 번째 검을 잇습니다.",
+        "aim": "enemy",
+        "reach": 70,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "hwarang",
+            "slot": 0
+          }
+        ],
+        "id": "hwarang-0",
+        "slot": 0,
+        "icon": "assets/skills/hwarang-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "교차검무",
+        "cd": 7,
+        "desc": "대상을 가로질러 돌아오며 두 번 교차해 벱니다. 시전 후0.65초 동안 받는 피해30% 감소.",
+        "aim": "enemy",
+        "reach": 70,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "hwarang",
+            "slot": 1
+          }
+        ],
+        "id": "hwarang-1",
+        "slot": 1,
+        "icon": "assets/skills/hwarang-1.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "낙화보",
+        "cd": 10,
+        "desc": "대상의 옆으로 스쳐 지나가 다음 일격 강화. 시전 후0.35초 동안 받는 피해30% 감소.",
+        "aim": "self",
+        "reach": 70,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "hwarang",
+            "slot": 2
+          }
+        ],
+        "id": "hwarang-2",
+        "slot": 2,
+        "icon": "assets/skills/hwarang-2.png",
+        "damageType": "physical",
+        "roleLabel": "이동·강화"
+      },
+      {
+        "name": "백화윤무",
+        "cd": 18,
+        "desc": "10회 검무 후 마지막 강타. 시전 후2.5초 동안 받는 피해30% 감소하며, 마지막 타격 후 행동을 잇습니다.",
+        "aim": "enemy",
+        "reach": 100,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "hwarang",
+            "slot": 3
+          }
+        ],
+        "id": "hwarang-3",
+        "slot": 3,
+        "icon": "assets/skills/hwarang-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "swordsman-hwando": {
+    "name": "검객",
+    "base": 0,
+    "adv": 2,
+    "skills": [
+      {
+        "name": "초식각인",
+        "cd": 4,
+        "desc": "검흔을 남기는 초식. 검흔 적 처치 시 초식1초/발도2초 재사용 감소(0.65초 간격). 처치 후1.5초간 이동15%·공격 속도10% 증가.",
+        "aim": "enemy",
+        "reach": 65,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "swordsman-hwando",
+            "slot": 0
+          }
+        ],
+        "id": "swordsman-hwando-0",
+        "slot": 0,
+        "icon": "assets/skills/swordsman-hwando-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "칼집받기",
+        "cd": 7,
+        "desc": "다음 공격을 칼집으로 받아 납도하고, 다음 발도를 즉시 준비.",
+        "aim": "self",
+        "reach": 60,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "swordsman-hwando",
+            "slot": 1
+          }
+        ],
+        "id": "swordsman-hwando-1",
+        "slot": 1,
+        "icon": "assets/skills/swordsman-hwando-1.png",
+        "damageType": "physical",
+        "roleLabel": "납도·반격"
+      },
+      {
+        "name": "정중동",
+        "cd": 10,
+        "desc": "납도하며 이동. 다음 기본 공격이 짧은 발도로 변경.",
+        "aim": "self",
+        "reach": 61,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "swordsman-hwando",
+            "slot": 2
+          }
+        ],
+        "id": "swordsman-hwando-2",
+        "slot": 2,
+        "icon": "assets/skills/swordsman-hwando-2.png",
+        "damageType": "physical",
+        "roleLabel": "납도·이동"
+      },
+      {
+        "name": "일선발도",
+        "cd": 18,
+        "desc": "검흔과 이어받은 준비로 강화되는 발도. 명중할 때만 준비를 소비하며, 보스 검흔3중첩 발도는20% 강화. 검흔 적 처치 시 재사용2초 감소(0.65초 간격). 명중 후 즉시 발도 준비도 소비됩니다.",
+        "aim": "enemy",
+        "reach": 95,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "swordsman-hwando",
+            "slot": 3
+          }
+        ],
+        "id": "swordsman-hwando-3",
+        "slot": 3,
+        "icon": "assets/skills/swordsman-hwando-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "spearman": {
+    "name": "창병",
+    "base": 1,
+    "adv": -1,
+    "skills": [
+      {
+        "name": "삼절찌름",
+        "cd": 4,
+        "desc": "같은 방향을 짧게·중간·길게 세 번 찌릅니다.",
+        "aim": "enemy",
+        "reach": 80,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "spearman",
+            "slot": 0
+          }
+        ],
+        "id": "spearman-0",
+        "slot": 0,
+        "icon": "assets/skills/spearman-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "창대후리기",
+        "cd": 7,
+        "desc": "가까운 전방 적을 밀어내 창끝 거리를 확보.",
+        "aim": "enemy",
+        "reach": 65,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "spearman",
+            "slot": 1
+          }
+        ],
+        "id": "spearman-1",
+        "slot": 1,
+        "icon": "assets/skills/spearman-1.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "창끝대기",
+        "cd": 10,
+        "desc": "겨눈 창의 선을 넘어 접근하는 첫 적을 찔러 멈춥니다.",
+        "aim": "self",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "spearman",
+            "slot": 2
+          }
+        ],
+        "id": "spearman-2",
+        "slot": 2,
+        "icon": "assets/skills/spearman-2.png",
+        "damageType": "physical",
+        "roleLabel": "물리·요격"
+      },
+      {
+        "name": "일렬꿰기",
+        "cd": 18,
+        "desc": "전방의 적을 일렬로 꿰뚫는 강한 관통 찌르기. 뒤의 적에게도 같은 위력.",
+        "aim": "enemy",
+        "reach": 125,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "spearman",
+            "slot": 3
+          }
+        ],
+        "id": "spearman-3",
+        "slot": 3,
+        "icon": "assets/skills/spearman-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "gaema-warrior": {
+    "name": "개마무사",
+    "base": 1,
+    "adv": 0,
+    "skills": [
+      {
+        "name": "기창돌파",
+        "cd": 4,
+        "desc": "직선으로 기병창을 낮추고 적의 전열을 관통.",
+        "aim": "enemy",
+        "reach": 100,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "gaema-warrior",
+            "slot": 0
+          }
+        ],
+        "id": "gaema-warrior-0",
+        "slot": 0,
+        "icon": "assets/skills/gaema-warrior-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "고삐선회",
+        "cd": 7,
+        "desc": "돌진 끝에서 말머리를 틀어 바깥쪽 적을 창으로 휩씁니다.",
+        "aim": "enemy",
+        "reach": 90,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "gaema-warrior",
+            "slot": 1
+          }
+        ],
+        "id": "gaema-warrior-1",
+        "slot": 1,
+        "icon": "assets/skills/gaema-warrior-1.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "철기보폭",
+        "cd": 10,
+        "desc": "잠시 일반 적의 몸에 막히지 않고 이동. 통과 자체는 피해 없음.",
+        "aim": "self",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "gaema-warrior",
+            "slot": 2
+          }
+        ],
+        "id": "gaema-warrior-2",
+        "slot": 2,
+        "icon": "assets/skills/gaema-warrior-2.png",
+        "damageType": "physical",
+        "roleLabel": "이동·돌파"
+      },
+      {
+        "name": "전열붕괴",
+        "cd": 18,
+        "desc": "기병창 돌파로 전열을 뚫고, 끝에서 넓게 휘둘러 적 무리를 무너뜨립니다.",
+        "aim": "enemy",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "gaema-warrior",
+            "slot": 3
+          }
+        ],
+        "id": "gaema-warrior-3",
+        "slot": 3,
+        "icon": "assets/skills/gaema-warrior-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "woldo-warrior": {
+    "name": "월도무사",
+    "base": 1,
+    "adv": 1,
+    "skills": [
+      {
+        "name": "반월끝베기",
+        "cd": 4,
+        "desc": "넓은 반월 궤적. 바깥쪽 칼끝에 맞으면 피해 증가.",
+        "aim": "enemy",
+        "reach": 100,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "woldo-warrior",
+            "slot": 0
+          }
+        ],
+        "id": "woldo-warrior-0",
+        "slot": 0,
+        "icon": "assets/skills/woldo-warrior-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "갈고리걸이",
+        "cd": 7,
+        "desc": "먼 적을 발밑이 아닌 칼끝 거리까지만 끌어옵니다.",
+        "aim": "enemy",
+        "reach": 110,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "woldo-warrior",
+            "slot": 1
+          }
+        ],
+        "id": "woldo-warrior-1",
+        "slot": 1,
+        "icon": "assets/skills/woldo-warrior-1.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "장병물림",
+        "cd": 10,
+        "desc": "뒤로 물러나며 가까운 적을 창대로 밀쳐 거리를 복구.",
+        "aim": "enemy",
+        "reach": 78,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "woldo-warrior",
+            "slot": 2
+          }
+        ],
+        "id": "woldo-warrior-2",
+        "slot": 2,
+        "icon": "assets/skills/woldo-warrior-2.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "언월양단",
+        "cd": 18,
+        "desc": "큰 반월 베기 후 더 긴 언월 강타. 바깥 칼끝에 맞은 적은 추가 피해.",
+        "aim": "enemy",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "woldo-warrior",
+            "slot": 3
+          }
+        ],
+        "id": "woldo-warrior-3",
+        "slot": 3,
+        "icon": "assets/skills/woldo-warrior-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "royal-guard": {
+    "name": "금군",
+    "base": 1,
+    "adv": 2,
+    "skills": [
+      {
+        "name": "방패밀이",
+        "cd": 4,
+        "desc": "방패로 밀고 전방을 관통하는 창격을 잇습니다.",
+        "aim": "enemy",
+        "reach": 55,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "royal-guard",
+            "slot": 0
+          }
+        ],
+        "id": "royal-guard-0",
+        "slot": 0,
+        "icon": "assets/skills/royal-guard-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "철벽정면",
+        "cd": 7,
+        "desc": "3초간 정면 피해 70%를 막고 충격을 저장합니다. 방어 성공 시 전방에 반격하며, 반격은 0.65초 간격으로 발동합니다.",
+        "aim": "self",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "royal-guard",
+            "slot": 1
+          }
+        ],
+        "id": "royal-guard-1",
+        "slot": 1,
+        "icon": "assets/skills/royal-guard-1.png",
+        "damageType": "physical",
+        "roleLabel": "전방 방어"
+      },
+      {
+        "name": "호위진",
+        "cd": 10,
+        "desc": "전방을 향한 방패 호위. 5초간 정면에서 받는 피해 45% 감소. 후방 공격은 막지 못합니다.",
+        "aim": "self",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "royal-guard",
+            "slot": 2
+          }
+        ],
+        "id": "royal-guard-2",
+        "slot": 2,
+        "icon": "assets/skills/royal-guard-2.png",
+        "damageType": "physical",
+        "roleLabel": "보호"
+      },
+      {
+        "name": "금위반격",
+        "cd": 18,
+        "desc": "저장한 충격이 방패 반격의 범위와 위력을 키웁니다. 충격을 가득 채우면 관통 창격을 추가합니다.",
+        "aim": "enemy",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "royal-guard",
+            "slot": 3
+          }
+        ],
+        "id": "royal-guard-3",
+        "slot": 3,
+        "icon": "assets/skills/royal-guard-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "archer": {
+    "name": "궁수",
+    "base": 2,
+    "adv": -1,
+    "skills": [
+      {
+        "name": "겹시위",
+        "cd": 4,
+        "desc": "한 적에게 두 발 연속 사격.",
+        "aim": "enemy",
+        "reach": 331,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "archer",
+            "slot": 0
+          }
+        ],
+        "id": "archer-0",
+        "slot": 0,
+        "icon": "assets/skills/archer-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "벌림살",
+        "cd": 7,
+        "desc": "다른 세 방향의 화살. 같은 적이 중복으로 맞지 않습니다.",
+        "aim": "enemy",
+        "reach": 329,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "archer",
+            "slot": 1
+          }
+        ],
+        "id": "archer-1",
+        "slot": 1,
+        "icon": "assets/skills/archer-1.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "물러쏘기",
+        "cd": 10,
+        "desc": "뒤로 물러나며 추적하던 적에게 사격.",
+        "aim": "enemy",
+        "reach": 331,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "archer",
+            "slot": 2
+          }
+        ],
+        "id": "archer-2",
+        "slot": 2,
+        "icon": "assets/skills/archer-2.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "꿰뚫는 살",
+        "cd": 18,
+        "desc": "두 발의 관통살 뒤 굵은 마지막 화살. 직선상의 적을 세 차례 꿰뚫습니다.",
+        "aim": "enemy",
+        "reach": 404,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "archer",
+            "slot": 3
+          }
+        ],
+        "id": "archer-3",
+        "slot": 3,
+        "icon": "assets/skills/archer-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "master-archer": {
+    "name": "신궁",
+    "base": 2,
+    "adv": 0,
+    "skills": [
+      {
+        "name": "맥짚는 살",
+        "cd": 4,
+        "desc": "조준을 완성하면 강해지는 단일 사격.",
+        "aim": "enemy",
+        "reach": 343,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "master-archer",
+            "slot": 0
+          }
+        ],
+        "id": "master-archer-0",
+        "slot": 0,
+        "icon": "assets/skills/master-archer-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "호흡고정",
+        "cd": 7,
+        "desc": "제자리에서 조준을 빠르게 완성. 이동하면 해제.",
+        "aim": "self",
+        "reach": 130,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "master-archer",
+            "slot": 1
+          }
+        ],
+        "id": "master-archer-1",
+        "slot": 1,
+        "icon": "assets/skills/master-archer-1.png",
+        "damageType": "physical",
+        "roleLabel": "조준"
+      },
+      {
+        "name": "시야열기",
+        "cd": 10,
+        "desc": "사거리와 조준 유지 시간을 늘려 움직이는 적을 추적.",
+        "aim": "self",
+        "reach": 130,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "master-archer",
+            "slot": 2
+          }
+        ],
+        "id": "master-archer-2",
+        "slot": 2,
+        "icon": "assets/skills/master-archer-2.png",
+        "damageType": "physical",
+        "roleLabel": "사거리 강화"
+      },
+      {
+        "name": "천궁일시",
+        "cd": 18,
+        "desc": "조준을 소모하는 단일 필살 사격. 조준3을 완성하면 공격력14배에 확정 치명타. AUTO는 조준3을 채워 발사합니다.",
+        "aim": "enemy",
+        "reach": 422,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "master-archer",
+            "slot": 3
+          }
+        ],
+        "id": "master-archer-3",
+        "slot": 3,
+        "icon": "assets/skills/master-archer-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "mounted-archer": {
+    "name": "궁기병",
+    "base": 2,
+    "adv": 1,
+    "skills": [
+      {
+        "name": "주행연사",
+        "cd": 4,
+        "desc": "이동 중 네 발, 정지 중 두 발 연사. AUTO는 안전한 측면 이동을 시도하고, 이미 날아가는 화살의 예상 피해가 충분하면 다음 가까운 적으로 분배합니다.",
+        "aim": "enemy",
+        "reach": 320,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "mounted-archer",
+            "slot": 0
+          }
+        ],
+        "id": "mounted-archer-0",
+        "slot": 0,
+        "icon": "assets/skills/mounted-archer-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "반주사격",
+        "cd": 7,
+        "desc": "옆으로 휘어 달리며 안쪽의 여러 적에게 화살 분배.",
+        "aim": "enemy",
+        "reach": 320,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "mounted-archer",
+            "slot": 1
+          }
+        ],
+        "id": "mounted-archer-1",
+        "slot": 1,
+        "icon": "assets/skills/mounted-archer-1.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "고삐늦추기",
+        "cd": 10,
+        "desc": "잠시 감속한 뒤 빠르게 거리를 벌리며 뒤로 사격.",
+        "aim": "enemy",
+        "reach": 320,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "mounted-archer",
+            "slot": 2
+          }
+        ],
+        "id": "mounted-archer-2",
+        "slot": 2,
+        "icon": "assets/skills/mounted-archer-2.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "질풍횡단",
+        "cd": 18,
+        "desc": "적과 거리를 유지하는 호를 그리며 연속 사격합니다. 직접 이동 입력을 주면 자동 이동 대신 입력을 따르며 사격합니다.",
+        "aim": "enemy",
+        "reach": 320,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "mounted-archer",
+            "slot": 3
+          }
+        ],
+        "id": "mounted-archer-3",
+        "slot": 3,
+        "icon": "assets/skills/mounted-archer-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "crossbowman": {
+    "name": "쇠뇌병",
+    "base": 2,
+    "adv": 2,
+    "skills": [
+      {
+        "name": "연발노전",
+        "cd": 3,
+        "desc": "세 발 연사. 기본 노전 피해를 보강하고 빈 탄창 자동 장전을1.2초로 단축합니다.",
+        "aim": "enemy",
+        "reach": 328,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "crossbowman",
+            "slot": 0
+          }
+        ],
+        "id": "crossbowman-0",
+        "slot": 0,
+        "icon": "assets/skills/crossbowman-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "철갑노전",
+        "cd": 6,
+        "desc": "다음 노전 한 발을 굵은 관통탄으로 바꿉니다.",
+        "aim": "self",
+        "reach": 130,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "crossbowman",
+            "slot": 1
+          }
+        ],
+        "id": "crossbowman-1",
+        "slot": 1,
+        "icon": "assets/skills/crossbowman-1.png",
+        "damageType": "physical",
+        "roleLabel": "특수 노전 장전"
+      },
+      {
+        "name": "급속장전",
+        "cd": 7,
+        "desc": "탄창을 즉시 보충. 빈 탄창이면 연사 준비가 더 빨라집니다.",
+        "aim": "self",
+        "reach": 130,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "crossbowman",
+            "slot": 2
+          }
+        ],
+        "id": "crossbowman-2",
+        "slot": 2,
+        "icon": "assets/skills/crossbowman-2.png",
+        "damageType": "physical",
+        "roleLabel": "재장전"
+      },
+      {
+        "name": "고정연노",
+        "cd": 16,
+        "desc": "자리에서12발 관통 연사. AUTO는 기본 사격을 유지할 수 있는 거리에서 시작하며, 이동하면 중단됩니다.",
+        "aim": "enemy",
+        "reach": 350,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "crossbowman",
+            "slot": 3
+          }
+        ],
+        "id": "crossbowman-3",
+        "slot": 3,
+        "icon": "assets/skills/crossbowman-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "gunner": {
+    "name": "포수",
+    "base": 3,
+    "adv": -1,
+    "skills": [
+      {
+        "name": "화승사격",
+        "cd": 4,
+        "desc": "한 적에게 화약탄을 발사.",
+        "aim": "enemy",
+        "reach": 304,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "gunner",
+            "slot": 0
+          }
+        ],
+        "id": "gunner-0",
+        "slot": 0,
+        "icon": "assets/skills/gunner-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "근접산탄",
+        "cd": 7,
+        "desc": "짧고 넓은 전방 산탄. 먼 적에게는 닿지 않습니다.",
+        "aim": "enemy",
+        "reach": 75,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "gunner",
+            "slot": 1
+          }
+        ],
+        "id": "gunner-1",
+        "slot": 1,
+        "icon": "assets/skills/gunner-1.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "연막이탈",
+        "cd": 10,
+        "desc": "연막을 남기고 물러나 적의 추적 정확도를 낮춥니다.",
+        "aim": "self",
+        "reach": 130,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "gunner",
+            "slot": 2
+          }
+        ],
+        "id": "gunner-2",
+        "slot": 2,
+        "icon": "assets/skills/gunner-2.png",
+        "damageType": "physical",
+        "roleLabel": "연막·이탈"
+      },
+      {
+        "name": "화약파열탄",
+        "cd": 18,
+        "desc": "묵직한 파열탄을 발사해 큰 무리를 폭파. 중심의 적에게 더 강한 피해.",
+        "aim": "enemy",
+        "reach": 304,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "gunner",
+            "slot": 3
+          }
+        ],
+        "id": "gunner-3",
+        "slot": 3,
+        "icon": "assets/skills/gunner-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "musketeer": {
+    "name": "조총수",
+    "base": 3,
+    "adv": 0,
+    "skills": [
+      {
+        "name": "정조준탄",
+        "cd": 3,
+        "desc": "장전한 한 발을 발사. 공격속도에 맞춰 재장전하며, 재장전 직후 사격이 강화됩니다.",
+        "aim": "enemy",
+        "reach": 374,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "musketeer",
+            "slot": 0
+          }
+        ],
+        "id": "musketeer-0",
+        "slot": 0,
+        "icon": "assets/skills/musketeer-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "철환교체",
+        "cd": 6,
+        "desc": "다음 탄을 폭발 없는 좁은 관통 철환으로 장전.",
+        "aim": "self",
+        "reach": 145,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "musketeer",
+            "slot": 1
+          }
+        ],
+        "id": "musketeer-1",
+        "slot": 1,
+        "icon": "assets/skills/musketeer-1.png",
+        "damageType": "physical",
+        "roleLabel": "철환 장전"
+      },
+      {
+        "name": "화승손질",
+        "cd": 9,
+        "desc": "다음 두 번의 장전 시간을 줄입니다.",
+        "aim": "self",
+        "reach": 130,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "musketeer",
+            "slot": 2
+          }
+        ],
+        "id": "musketeer-2",
+        "slot": 2,
+        "icon": "assets/skills/musketeer-2.png",
+        "damageType": "physical",
+        "roleLabel": "장전 강화"
+      },
+      {
+        "name": "삼단조총",
+        "cd": 16,
+        "desc": "빠른 재장전과 강화 사격을 세 차례 반복. 한 표적이 쓰러지면 다음 적에게 조준.",
+        "aim": "enemy",
+        "reach": 431,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "musketeer",
+            "slot": 3
+          }
+        ],
+        "id": "musketeer-3",
+        "slot": 3,
+        "icon": "assets/skills/musketeer-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "cannoneer": {
+    "name": "화포장",
+    "base": 3,
+    "adv": 1,
+    "skills": [
+      {
+        "name": "곡사포탄",
+        "cd": 4,
+        "desc": "대상 위치를 향한 곡사 포탄. 짧은 비행 뒤 착탄.",
+        "aim": "enemy",
+        "reach": 347,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "cannoneer",
+            "slot": 0
+          }
+        ],
+        "id": "cannoneer-0",
+        "slot": 0,
+        "icon": "assets/skills/cannoneer-0.png",
+        "damageType": "special",
+        "roleLabel": "특수 공격"
+      },
+      {
+        "name": "유산탄",
+        "cd": 7,
+        "desc": "중심 착탄과 바깥으로 퍼지는 파편의 피해 구간을 구분.",
+        "aim": "enemy",
+        "reach": 347,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "cannoneer",
+            "slot": 1
+          }
+        ],
+        "id": "cannoneer-1",
+        "slot": 1,
+        "icon": "assets/skills/cannoneer-1.png",
+        "damageType": "special",
+        "roleLabel": "특수 공격"
+      },
+      {
+        "name": "포가고정",
+        "cd": 10,
+        "desc": "다음 포격의 중심 피해를 높입니다. 이동하면 고정 해제.",
+        "aim": "self",
+        "reach": 130,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "cannoneer",
+            "slot": 2
+          }
+        ],
+        "id": "cannoneer-2",
+        "slot": 2,
+        "icon": "assets/skills/cannoneer-2.png",
+        "damageType": "special",
+        "roleLabel": "포격 준비"
+      },
+      {
+        "name": "축차포격",
+        "cd": 18,
+        "desc": "전방을 따라 다섯 차례 순차 포격. 마지막 포탄은 큰 폭발과 파편으로 마무리.",
+        "aim": "enemy",
+        "reach": 476,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "cannoneer",
+            "slot": 3
+          }
+        ],
+        "id": "cannoneer-3",
+        "slot": 3,
+        "icon": "assets/skills/cannoneer-3.png",
+        "damageType": "special",
+        "roleLabel": "궁극기 · 특수"
+      }
+    ]
+  },
+  "tiger-hunter": {
+    "name": "착호포수",
+    "base": 3,
+    "adv": 2,
+    "skills": [
+      {
+        "name": "추적철탄",
+        "cd": 4,
+        "desc": "덫에 걸렸던 적에게 강해지는 단일 장총탄.",
+        "aim": "enemy",
+        "reach": 331,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "tiger-hunter",
+            "slot": 0
+          }
+        ],
+        "id": "tiger-hunter-0",
+        "slot": 0,
+        "icon": "assets/skills/tiger-hunter-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "쇠덫놓기",
+        "cd": 7,
+        "desc": "대상 발밑에 덫. 일반 적을 붙잡고 보스에게 무력화·급소 노출.",
+        "aim": "enemy",
+        "reach": 331,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "tiger-hunter",
+            "slot": 1
+          }
+        ],
+        "id": "tiger-hunter-1",
+        "slot": 1,
+        "icon": "assets/skills/tiger-hunter-1.png",
+        "damageType": "physical",
+        "roleLabel": "덫·제어"
+      },
+      {
+        "name": "급소관찰",
+        "cd": 10,
+        "desc": "대상의 공격 동작이 끝날 때 급소를 드러냅니다.",
+        "aim": "enemy",
+        "reach": 314,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "tiger-hunter",
+            "slot": 2
+          }
+        ],
+        "id": "tiger-hunter-2",
+        "slot": 2,
+        "icon": "assets/skills/tiger-hunter-2.png",
+        "damageType": "physical",
+        "roleLabel": "급소 관찰"
+      },
+      {
+        "name": "착호필살",
+        "cd": 18,
+        "desc": "한 적을 겨누는 필살탄. 덫 또는 급소 노출 대상에게 위력35% 증가. 대상의 약점 피해 증가도 적용됩니다. 기본 장총탄의 보스 추가 피해는15%입니다.",
+        "aim": "enemy",
+        "reach": 389,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "tiger-hunter",
+            "slot": 3
+          }
+        ],
+        "id": "tiger-hunter-3",
+        "slot": 3,
+        "icon": "assets/skills/tiger-hunter-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "martial-artist": {
+    "name": "무예가",
+    "base": 4,
+    "adv": -1,
+    "skills": [
+      {
+        "name": "잇단권",
+        "cd": 4,
+        "desc": "앞의 한 적에게 짧은 세 번의 타격.",
+        "aim": "enemy",
+        "reach": 44,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "martial-artist",
+            "slot": 0
+          }
+        ],
+        "id": "martial-artist-0",
+        "slot": 0,
+        "icon": "assets/skills/martial-artist-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "밀어치기",
+        "cd": 7,
+        "desc": "손바닥으로 가까운 전방 적을 밀쳐냅니다.",
+        "aim": "enemy",
+        "reach": 48,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "martial-artist",
+            "slot": 1
+          }
+        ],
+        "id": "martial-artist-1",
+        "slot": 1,
+        "icon": "assets/skills/martial-artist-1.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "엇딛기",
+        "cd": 10,
+        "desc": "옆으로 비켜 다음 기본 공격을 빠르게 연결.",
+        "aim": "self",
+        "reach": 55,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "martial-artist",
+            "slot": 2
+          }
+        ],
+        "id": "martial-artist-2",
+        "slot": 2,
+        "icon": "assets/skills/martial-artist-2.png",
+        "damageType": "physical",
+        "roleLabel": "이동·강화"
+      },
+      {
+        "name": "진각울림",
+        "cd": 18,
+        "desc": "전방 장타로 적을 흔든 뒤 진각으로 주변 무리를 강타·기절.",
+        "aim": "enemy",
+        "reach": 68,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "martial-artist",
+            "slot": 3
+          }
+        ],
+        "id": "martial-artist-3",
+        "slot": 3,
+        "icon": "assets/skills/martial-artist-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "fist-master": {
+    "name": "권법가",
+    "base": 4,
+    "adv": 0,
+    "skills": [
+      {
+        "name": "쇄도연권",
+        "cd": 4,
+        "desc": "다섯 번 연타. 처치하면 가까운 다음 적으로 잇고 첫 번째·네 번째 명중에 연계를 쌓습니다.",
+        "aim": "enemy",
+        "reach": 46,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "fist-master",
+            "slot": 0
+          }
+        ],
+        "id": "fist-master-0",
+        "slot": 0,
+        "icon": "assets/skills/fist-master-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "파갑장",
+        "cd": 7,
+        "desc": "연계 중 손바닥 일격으로 방어 약화.",
+        "aim": "enemy",
+        "reach": 50,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "fist-master",
+            "slot": 1
+          }
+        ],
+        "id": "fist-master-1",
+        "slot": 1,
+        "icon": "assets/skills/fist-master-1.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "촌보밀착",
+        "cd": 10,
+        "desc": "같은 대상을 짧게 따라붙어 연계 유효 시간을 연장.",
+        "aim": "enemy",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "fist-master",
+            "slot": 2
+          }
+        ],
+        "id": "fist-master-2",
+        "slot": 2,
+        "icon": "assets/skills/fist-master-2.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "백열종권",
+        "cd": 18,
+        "desc": "연속 타격 후 쌓은 연계를 강한 결산타로 터뜨립니다. AUTO는 튼튼한 적에게4연계를 준비합니다.",
+        "aim": "enemy",
+        "reach": 55,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "fist-master",
+            "slot": 3
+          }
+        ],
+        "id": "fist-master-3",
+        "slot": 3,
+        "icon": "assets/skills/fist-master-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "taekkyeon": {
+    "name": "택견꾼",
+    "base": 4,
+    "adv": 1,
+    "skills": [
+      {
+        "name": "발등차기",
+        "cd": 4,
+        "desc": "한 적의 발등을 차 다음 공격 시작을 늦춥니다.",
+        "aim": "enemy",
+        "reach": 55,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "taekkyeon",
+            "slot": 0
+          }
+        ],
+        "id": "taekkyeon-0",
+        "slot": 0,
+        "icon": "assets/skills/taekkyeon-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "발목걸이",
+        "cd": 7,
+        "desc": "공격 준비 중인 적을 넘어뜨립니다. 보스에게 무력화.",
+        "aim": "enemy",
+        "reach": 45,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "taekkyeon",
+            "slot": 1
+          }
+        ],
+        "id": "taekkyeon-1",
+        "slot": 1,
+        "icon": "assets/skills/taekkyeon-1.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "흘림새",
+        "cd": 10,
+        "desc": "공격을 흘리면 공격한 적의 옆으로 비켜서 반격 기회 획득.",
+        "aim": "self",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "taekkyeon",
+            "slot": 2
+          }
+        ],
+        "id": "taekkyeon-2",
+        "slot": 2,
+        "icon": "assets/skills/taekkyeon-2.png",
+        "damageType": "physical",
+        "roleLabel": "흘리기"
+      },
+      {
+        "name": "되차기",
+        "cd": 18,
+        "desc": "낮은 발차기 후 넓은 회전 발차기. 넘어지거나 공격을 빗맞힌 적에게 마무리 강화.",
+        "aim": "enemy",
+        "reach": 73,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "taekkyeon",
+            "slot": 3
+          }
+        ],
+        "id": "taekkyeon-3",
+        "slot": 3,
+        "icon": "assets/skills/taekkyeon-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "strongman": {
+    "name": "역사",
+    "base": 4,
+    "adv": 2,
+    "skills": [
+      {
+        "name": "철퇴낙하",
+        "cd": 4,
+        "desc": "양손 철퇴로 한 지점을 강타해 가까운 적을 기절.",
+        "aim": "enemy",
+        "reach": 60,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "strongman",
+            "slot": 0
+          }
+        ],
+        "id": "strongman-0",
+        "slot": 0,
+        "icon": "assets/skills/strongman-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "돌부숨",
+        "cd": 7,
+        "desc": "전방 지면을 타고 이동하는 낮은 파편.",
+        "aim": "enemy",
+        "reach": 90,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "strongman",
+            "slot": 1
+          }
+        ],
+        "id": "strongman-1",
+        "slot": 1,
+        "icon": "assets/skills/strongman-1.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "뿌리박기",
+        "cd": 10,
+        "desc": "다음 강타 준비 중 방해 저항. 준비 동안 이동 감소.",
+        "aim": "self",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "strongman",
+            "slot": 2
+          }
+        ],
+        "id": "strongman-2",
+        "slot": 2,
+        "icon": "assets/skills/strongman-2.png",
+        "damageType": "physical",
+        "roleLabel": "강타 준비"
+      },
+      {
+        "name": "산허물기",
+        "cd": 18,
+        "desc": "철퇴로 지반을 뒤집는 넓고 강한 강타. 중심에 큰 피해, 외곽에 피해와 무력화.",
+        "aim": "enemy",
+        "reach": 75,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "strongman",
+            "slot": 3
+          }
+        ],
+        "id": "strongman-3",
+        "slot": 3,
+        "icon": "assets/skills/strongman-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "spellcaster": {
+    "name": "술사",
+    "base": 5,
+    "adv": -1,
+    "skills": [
+      {
+        "name": "화령부",
+        "cd": 4,
+        "desc": "한 적에게 불을 붙여 지속 피해.",
+        "aim": "enemy",
+        "reach": 240,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "spellcaster",
+            "slot": 0
+          }
+        ],
+        "id": "spellcaster-0",
+        "slot": 0,
+        "icon": "assets/skills/spellcaster-0.png",
+        "damageType": "special",
+        "roleLabel": "특수 공격"
+      },
+      {
+        "name": "뇌격부",
+        "cd": 7,
+        "desc": "가까운 네 적을 잇는 번개.",
+        "aim": "enemy",
+        "reach": 259,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "spellcaster",
+            "slot": 1
+          }
+        ],
+        "id": "spellcaster-1",
+        "slot": 1,
+        "icon": "assets/skills/spellcaster-1.png",
+        "damageType": "special",
+        "roleLabel": "특수 공격"
+      },
+      {
+        "name": "호신부",
+        "cd": 10,
+        "desc": "짧은 보호 부적으로 피해 흡수.",
+        "aim": "self",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "spellcaster",
+            "slot": 2
+          }
+        ],
+        "id": "spellcaster-2",
+        "slot": 2,
+        "icon": "assets/skills/spellcaster-2.png",
+        "damageType": "special",
+        "roleLabel": "보호"
+      },
+      {
+        "name": "오행진",
+        "cd": 18,
+        "desc": "넓은 원소 영역이 빠르게 타격하고 주기적으로 강한 원소 파열. 화상 동반.",
+        "aim": "enemy",
+        "reach": 240,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "spellcaster",
+            "slot": 3
+          }
+        ],
+        "id": "spellcaster-3",
+        "slot": 3,
+        "icon": "assets/skills/spellcaster-3.png",
+        "damageType": "special",
+        "roleLabel": "궁극기 · 특수"
+      }
+    ]
+  },
+  "taoist": {
+    "name": "도사",
+    "base": 5,
+    "adv": 0,
+    "skills": [
+      {
+        "name": "화룡부",
+        "cd": 4,
+        "desc": "직선의 적들에게 화염을 남깁니다.",
+        "aim": "enemy",
+        "reach": 279,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "taoist",
+            "slot": 0
+          }
+        ],
+        "id": "taoist-0",
+        "slot": 0,
+        "icon": "assets/skills/taoist-0.png",
+        "damageType": "special",
+        "roleLabel": "특수 공격"
+      },
+      {
+        "name": "빙쇄부",
+        "cd": 7,
+        "desc": "불붙은 적은 증기로 시야 방해·젖음. 그 외 적은 4초 냉기: 이동50%·공격25% 감속. 냉기 3중첩은 일반 몬스터를 잠시 빙결. 보스는 빙결 대신 이동25%·공격25% 감속.",
+        "aim": "enemy",
+        "reach": 260,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "taoist",
+            "slot": 1
+          }
+        ],
+        "id": "taoist-1",
+        "slot": 1,
+        "icon": "assets/skills/taoist-1.png",
+        "damageType": "special",
+        "roleLabel": "특수 공격"
+      },
+      {
+        "name": "뇌접부",
+        "cd": 10,
+        "desc": "젖거나 느린 적은 번개 연결 확장, 불붙은 적은 단일 과열.",
+        "aim": "enemy",
+        "reach": 300,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "taoist",
+            "slot": 2
+          }
+        ],
+        "id": "taoist-2",
+        "slot": 2,
+        "icon": "assets/skills/taoist-2.png",
+        "damageType": "special",
+        "roleLabel": "특수 공격"
+      },
+      {
+        "name": "오행전환",
+        "cd": 18,
+        "desc": "냉기 파쇄 → 번개 연쇄 → 원소 해방의3단 공격. 걸려 있던 원소가 많을수록 강화되며 마지막에 정리.",
+        "aim": "enemy",
+        "reach": 310,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "taoist",
+            "slot": 3
+          }
+        ],
+        "id": "taoist-3",
+        "slot": 3,
+        "icon": "assets/skills/taoist-3.png",
+        "damageType": "special",
+        "roleLabel": "궁극기 · 특수"
+      }
+    ]
+  },
+  "shaman": {
+    "name": "무당",
+    "base": 5,
+    "adv": 1,
+    "skills": [
+      {
+        "name": "혼불쇄도",
+        "cd": 6,
+        "desc": "자동 소환된 여우 신령이 가까운 세 적에게 혼불을 세 차례 연속 발사합니다.",
+        "aim": "enemy",
+        "reach": 390,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "shaman",
+            "slot": 0
+          }
+        ],
+        "id": "shaman-0",
+        "slot": 0,
+        "icon": "assets/skills/shaman-0.png",
+        "damageType": "special",
+        "roleLabel": "신령 명령·다중 혼불"
+      },
+      {
+        "name": "범의 습격",
+        "cd": 8,
+        "desc": "자동 소환된 호랑이 신령이 대상에게 달려들어 전방을 덮칩니다. 보스에게 무력화 피해.",
+        "aim": "enemy",
+        "reach": 360,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "shaman",
+            "slot": 1
+          }
+        ],
+        "id": "shaman-1",
+        "slot": 1,
+        "icon": "assets/skills/shaman-1.png",
+        "damageType": "special",
+        "roleLabel": "신령 명령·돌진"
+      },
+      {
+        "name": "신내림",
+        "cd": 12,
+        "desc": "신령 위치에서 즉시 혼불 발사. 5초간 무당 공격 속도30%·평타 추가 혼불, 신령 공격 속도45%·이동 속도25% 증가.",
+        "aim": "self",
+        "reach": 145,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "shaman",
+            "slot": 2
+          }
+        ],
+        "id": "shaman-2",
+        "slot": 2,
+        "icon": "assets/skills/shaman-2.png",
+        "damageType": "special",
+        "roleLabel": "빙의·혼불 강화"
+      },
+      {
+        "name": "합령굿",
+        "cd": 16,
+        "desc": "움직이는 신령에게 세 차례 협공 명령. 명령 공격은 유지하며 신령의 보스 대상 자율 평타는65% 피해입니다.",
+        "aim": "enemy",
+        "reach": 360,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "shaman",
+            "slot": 3
+          }
+        ],
+        "id": "shaman-3",
+        "slot": 3,
+        "icon": "assets/skills/shaman-3.png",
+        "damageType": "special",
+        "roleLabel": "궁극기 · 특수"
+      }
+    ]
+  },
+  "monk": {
+    "name": "법승",
+    "base": 5,
+    "adv": 2,
+    "skills": [
+      {
+        "name": "법력주",
+        "cd": 4,
+        "desc": "금빛 법력 구슬을 직선으로 보냅니다.",
+        "aim": "enemy",
+        "reach": 252,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "monk",
+            "slot": 0
+          }
+        ],
+        "id": "monk-0",
+        "slot": 0,
+        "icon": "assets/skills/monk-0.png",
+        "damageType": "special",
+        "roleLabel": "특수 공격"
+      },
+      {
+        "name": "금강법륜",
+        "cd": 8,
+        "desc": "회전하는 법륜. 같은 보스를 계속 공격하면 집중이 최대5회 쌓여 석장·법륜 기술 피해를 단계별8% 강화합니다.",
+        "aim": "self",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "monk",
+            "slot": 1
+          }
+        ],
+        "id": "monk-1",
+        "slot": 1,
+        "icon": "assets/skills/monk-1.png",
+        "damageType": "special",
+        "roleLabel": "특수·법륜"
+      },
+      {
+        "name": "자비회수",
+        "cd": 10,
+        "desc": "법륜을 회수해 회복·정화. 회수하면 법륜 공격 중단.",
+        "aim": "self",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "monk",
+            "slot": 2
+          }
+        ],
+        "id": "monk-2",
+        "slot": 2,
+        "icon": "assets/skills/monk-2.png",
+        "damageType": "special",
+        "roleLabel": "회복·정화"
+      },
+      {
+        "name": "수호법륜",
+        "cd": 16,
+        "desc": "강화된 여섯 법륜이8초간 안팎으로 왕복 회전하며 실제 닿은 적을 빠르게 베어냅니다. 안쪽은 보호.",
+        "aim": "self",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "monk",
+            "slot": 3
+          }
+        ],
+        "id": "monk-3",
+        "slot": 3,
+        "icon": "assets/skills/monk-3.png",
+        "damageType": "special",
+        "roleLabel": "궁극기 · 특수"
+      }
+    ]
+  },
+  "wanderer": {
+    "name": "유랑객",
+    "base": 6,
+    "adv": -1,
+    "skills": [
+      {
+        "name": "빈틈찌르기",
+        "cd": 4,
+        "desc": "짧게 접근해 한 적을 단검으로 찌릅니다.",
+        "aim": "enemy",
+        "reach": 45,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "wanderer",
+            "slot": 0
+          }
+        ],
+        "id": "wanderer-0",
+        "slot": 0,
+        "icon": "assets/skills/wanderer-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "비도한쌍",
+        "cd": 7,
+        "desc": "두 비도를 다른 각도로 던져 각각 첫 적에게 멈춤.",
+        "aim": "enemy",
+        "reach": 95,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "wanderer",
+            "slot": 1
+          }
+        ],
+        "id": "wanderer-1",
+        "slot": 1,
+        "icon": "assets/skills/wanderer-1.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "샛길걸음",
+        "cd": 10,
+        "desc": "적의 옆으로 빠져 추적을 늦춥니다.",
+        "aim": "enemy",
+        "reach": 61,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "wanderer",
+            "slot": 2
+          }
+        ],
+        "id": "wanderer-2",
+        "slot": 2,
+        "icon": "assets/skills/wanderer-2.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "돌아급습",
+        "cd": 18,
+        "desc": "이탈했던 대상에게 복귀해 세 차례 급습. 마지막 단검이 강한 집중 피해.",
+        "aim": "enemy",
+        "reach": 75,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "wanderer",
+            "slot": 3
+          }
+        ],
+        "id": "wanderer-3",
+        "slot": 3,
+        "icon": "assets/skills/wanderer-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "righteous-bandit": {
+    "name": "의적",
+    "base": 6,
+    "adv": 0,
+    "skills": [
+      {
+        "name": "옆구리쌍아",
+        "cd": 4,
+        "desc": "측면으로 파고들어 두 번 찌릅니다. 타격 전에 대상이 쓰러지면 가까운 다음 적을 노리고, 조금 멀면 짧게 따라붙습니다.",
+        "aim": "enemy",
+        "reach": 48,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "righteous-bandit",
+            "slot": 0
+          }
+        ],
+        "id": "righteous-bandit-0",
+        "slot": 0,
+        "icon": "assets/skills/righteous-bandit-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "옷깃낚기",
+        "cd": 7,
+        "desc": "가까운 적의 공격 방향을 틀어 빗나가게 하고 보스에게 빈틈.",
+        "aim": "enemy",
+        "reach": 90,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "righteous-bandit",
+            "slot": 1
+          }
+        ],
+        "id": "righteous-bandit-1",
+        "slot": 1,
+        "icon": "assets/skills/righteous-bandit-1.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "연막묘수",
+        "cd": 10,
+        "desc": "작은 연막을 두고 옆으로 이탈. 연막에서 나온 첫 급습 강화.",
+        "aim": "self",
+        "reach": 67,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "righteous-bandit",
+            "slot": 2
+          }
+        ],
+        "id": "righteous-bandit-2",
+        "slot": 2,
+        "icon": "assets/skills/righteous-bandit-2.png",
+        "damageType": "physical",
+        "roleLabel": "연막·기습 강화"
+      },
+      {
+        "name": "허실교란",
+        "cd": 18,
+        "desc": "측면 진입 후4연격. 방어·약점을 노출시키고 마무리 일격. 이후 공격 강화.",
+        "aim": "enemy",
+        "reach": 90,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "righteous-bandit",
+            "slot": 3
+          }
+        ],
+        "id": "righteous-bandit-3",
+        "slot": 3,
+        "icon": "assets/skills/righteous-bandit-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "assassin": {
+    "name": "자객",
+    "base": 6,
+    "adv": 1,
+    "skills": [
+      {
+        "name": "흑침투척",
+        "cd": 4,
+        "desc": "한 적에게 암기를 꽂아 회수할 표식을 남깁니다.",
+        "aim": "enemy",
+        "reach": 225,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "assassin",
+            "slot": 0
+          }
+        ],
+        "id": "assassin-0",
+        "slot": 0,
+        "icon": "assets/skills/assassin-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "산개암기",
+        "cd": 7,
+        "desc": "여러 적에게 암기를 하나씩 꽂습니다. 한 적에게 중복 투척 없음.",
+        "aim": "enemy",
+        "reach": 261,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "assassin",
+            "slot": 1
+          }
+        ],
+        "id": "assassin-1",
+        "slot": 1,
+        "icon": "assets/skills/assassin-1.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "잠영교체",
+        "cd": 10,
+        "desc": "짧게 위치를 바꾸고 다음 암기가 표식 대상 뒤를 관통.",
+        "aim": "enemy",
+        "reach": 63,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "assassin",
+            "slot": 2
+          }
+        ],
+        "id": "assassin-2",
+        "slot": 2,
+        "icon": "assets/skills/assassin-2.png",
+        "damageType": "physical",
+        "roleLabel": "이동·관통 준비"
+      },
+      {
+        "name": "회수살",
+        "cd": 18,
+        "desc": "표식 암기들을 강하게 회수해 귀환 경로를 베어냅니다. 표식이 없으면 가까운 적에게 암기를 준비한 뒤 회수.",
+        "aim": "enemy",
+        "reach": 306,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "assassin",
+            "slot": 3
+          }
+        ],
+        "id": "assassin-3",
+        "slot": 3,
+        "icon": "assets/skills/assassin-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "executioner": {
+    "name": "망나니",
+    "base": 6,
+    "adv": 2,
+    "skills": [
+      {
+        "name": "난도삼참",
+        "cd": 4,
+        "desc": "한 적씩 빠르게 베며 처치 시 최대3명까지 연결. 적 처치 후2초간 이동20% 증가, 연속 추격도 가속됩니다. 주변 광역 피해 없음.",
+        "aim": "enemy",
+        "reach": 70,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "executioner",
+            "slot": 0
+          }
+        ],
+        "id": "executioner-0",
+        "slot": 0,
+        "icon": "assets/skills/executioner-0.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "추격참",
+        "cd": 7,
+        "desc": "대상에게 달려가 무거운 내려찍기. 빈사 적에게 강화.",
+        "aim": "enemy",
+        "reach": 110,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "executioner",
+            "slot": 1
+          }
+        ],
+        "id": "executioner-1",
+        "slot": 1,
+        "icon": "assets/skills/executioner-1.png",
+        "damageType": "physical",
+        "roleLabel": "물리 공격"
+      },
+      {
+        "name": "핏빛결의",
+        "cd": 12,
+        "desc": "참격 간격 단축과 공격 중 방해 저항.",
+        "aim": "self",
+        "reach": 110,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "executioner",
+            "slot": 2
+          }
+        ],
+        "id": "executioner-2",
+        "slot": 2,
+        "icon": "assets/skills/executioner-2.png",
+        "damageType": "physical",
+        "roleLabel": "공격 속도·저항"
+      },
+      {
+        "name": "연쇄참형",
+        "cd": 18,
+        "desc": "17연타 후18번째 처형타. 처치 시 다음 적에게 남은 참격을 연결하며 마지막 처치 후 짧은 추격참1회를 추가. 최대8명.",
+        "aim": "enemy",
+        "reach": 125,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "executioner",
+            "slot": 3
+          }
+        ],
+        "id": "executioner-3",
+        "slot": 3,
+        "icon": "assets/skills/executioner-3.png",
+        "damageType": "physical",
+        "roleLabel": "궁극기 · 물리"
+      }
+    ]
+  },
+  "musician": {
+    "name": "악공",
+    "base": 7,
+    "adv": -1,
+    "skills": [
+      {
+        "name": "장단파",
+        "cd": 4,
+        "desc": "전방으로 짧은 음파.",
+        "aim": "enemy",
+        "reach": 85,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "musician",
+            "slot": 0
+          }
+        ],
+        "id": "musician-0",
+        "slot": 0,
+        "icon": "assets/skills/musician-0.png",
+        "damageType": "special",
+        "roleLabel": "음파 · 전방"
+      },
+      {
+        "name": "엇박울림",
+        "cd": 7,
+        "desc": "첫 울림 뒤 잠깐 늦게 두 번째 박자 공격.",
+        "aim": "enemy",
+        "reach": 60,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "musician",
+            "slot": 1
+          }
+        ],
+        "id": "musician-1",
+        "slot": 1,
+        "icon": "assets/skills/musician-1.png",
+        "damageType": "special",
+        "roleLabel": "음파 · 두 박자"
+      },
+      {
+        "name": "흥돋우기",
+        "cd": 10,
+        "desc": "잠시 기본 공격 간격 단축.",
+        "aim": "self",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "musician",
+            "slot": 2
+          }
+        ],
+        "id": "musician-2",
+        "slot": 2,
+        "icon": "assets/skills/musician-2.png",
+        "damageType": "special",
+        "roleLabel": "강화 · 공격 속도"
+      },
+      {
+        "name": "대합주",
+        "cd": 18,
+        "desc": "세 번 커지는 전방 합주 음파로 무리를 밀어붙이고 마지막 박자 강타. 이후 공격 강화.",
+        "aim": "enemy",
+        "reach": 85,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "musician",
+            "slot": 3
+          }
+        ],
+        "id": "musician-3",
+        "slot": 3,
+        "icon": "assets/skills/musician-3.png",
+        "damageType": "special",
+        "roleLabel": "궁극기 · 특수"
+      }
+    ]
+  },
+  "war-drummer": {
+    "name": "군악사",
+    "base": 7,
+    "adv": 0,
+    "skills": [
+      {
+        "name": "진군일고",
+        "cd": 4,
+        "desc": "관통 충격파. 뒤의 적일수록 피해가 감소하며 최소40%. 보스에게는 온전한 피해.",
+        "aim": "enemy",
+        "reach": 130,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "war-drummer",
+            "slot": 0
+          }
+        ],
+        "id": "war-drummer-0",
+        "slot": 0,
+        "icon": "assets/skills/war-drummer-0.png",
+        "damageType": "special",
+        "roleLabel": "충격파 · 직선"
+      },
+      {
+        "name": "쇄진이고",
+        "cd": 7,
+        "desc": "넓고 짧은 둘째 박자로 가까운 적들을 밀어 모음.",
+        "aim": "enemy",
+        "reach": 65,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "war-drummer",
+            "slot": 1
+          }
+        ],
+        "id": "war-drummer-1",
+        "slot": 1,
+        "icon": "assets/skills/war-drummer-1.png",
+        "damageType": "special",
+        "roleLabel": "충격파 · 모으기"
+      },
+      {
+        "name": "호군장단",
+        "cd": 10,
+        "desc": "4초간 공격 속도25%·이동 속도15%와 방해 저항 증가. 진군하며 북의 공격 리듬을 유지합니다.",
+        "aim": "self",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "war-drummer",
+            "slot": 2
+          }
+        ],
+        "id": "war-drummer-2",
+        "slot": 2,
+        "icon": "assets/skills/war-drummer-2.png",
+        "damageType": "special",
+        "roleLabel": "강화 · 진군"
+      },
+      {
+        "name": "파군연고",
+        "cd": 18,
+        "desc": "다섯 충격파를 연속 방출. 후방 대상 피해가 점차 감소합니다. 보스 및 두 장단이 완성된 마지막 충격파는 감소 없이 강타.",
+        "aim": "enemy",
+        "reach": 205,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "war-drummer",
+            "slot": 3
+          }
+        ],
+        "id": "war-drummer-3",
+        "slot": 3,
+        "icon": "assets/skills/war-drummer-3.png",
+        "damageType": "special",
+        "roleLabel": "궁극기 · 특수"
+      }
+    ]
+  },
+  "geomungo": {
+    "name": "풍류객",
+    "base": 7,
+    "adv": 1,
+    "skills": [
+      {
+        "name": "청현관통",
+        "cd": 4,
+        "desc": "가늘고 긴 현음을 보내 공명 각인.",
+        "aim": "enemy",
+        "reach": 252,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "geomungo",
+            "slot": 0
+          }
+        ],
+        "id": "geomungo-0",
+        "slot": 0,
+        "icon": "assets/skills/geomungo-0.png",
+        "damageType": "special",
+        "roleLabel": "현음 · 관통"
+      },
+      {
+        "name": "현묶기",
+        "cd": 7,
+        "desc": "주변 적을 현으로 엮어 선 위의 적을 공격합니다. 연결된 적이 쓰러지면 가까운 적에게 현이 이어집니다.",
+        "aim": "enemy",
+        "reach": 269,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "geomungo",
+            "slot": 1
+          }
+        ],
+        "id": "geomungo-1",
+        "slot": 1,
+        "icon": "assets/skills/geomungo-1.png",
+        "damageType": "special",
+        "roleLabel": "공명 · 현 연결"
+      },
+      {
+        "name": "잔향연주",
+        "cd": 10,
+        "desc": "마지막 관통음파 경로에2초 잔향을 남깁니다. 6초간 새 관통음파에도 잔향이 붙어 추가 타격. 먼저 준비해도 다음 음파에 적용.",
+        "aim": "self",
+        "reach": 155,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "geomungo",
+            "slot": 2
+          }
+        ],
+        "id": "geomungo-2",
+        "slot": 2,
+        "icon": "assets/skills/geomungo-2.png",
+        "damageType": "special",
+        "roleLabel": "잔향 · 추가타"
+      },
+      {
+        "name": "공명붕주",
+        "cd": 18,
+        "desc": "표적들을 현으로 잇고 세 차례 튕깁니다. 현 경로의 적들이 함께 피격. 마지막 공명 해방 강화. 단일 적은 거문고와 연결.",
+        "aim": "enemy",
+        "reach": 269,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "geomungo",
+            "slot": 3
+          }
+        ],
+        "id": "geomungo-3",
+        "slot": 3,
+        "icon": "assets/skills/geomungo-3.png",
+        "damageType": "special",
+        "roleLabel": "궁극기 · 특수"
+      }
+    ]
+  },
+  "janggu": {
+    "name": "무악사",
+    "base": 7,
+    "adv": 2,
+    "skills": [
+      {
+        "name": "채편딛기",
+        "cd": 4,
+        "desc": "옆으로 딛으며 가까운 전방 타격.",
+        "aim": "enemy",
+        "reach": 65,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "janggu",
+            "slot": 0
+          }
+        ],
+        "id": "janggu-0",
+        "slot": 0,
+        "icon": "assets/skills/janggu-0.png",
+        "damageType": "special",
+        "roleLabel": "기동 · 채편"
+      },
+      {
+        "name": "궁편돌기",
+        "cd": 5,
+        "desc": "반대쪽으로 옆걸음하며 적을 향해 궁편 타격. 채편 다음에 사용하면 장단 연결.",
+        "aim": "enemy",
+        "reach": 70,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "janggu",
+            "slot": 1
+          }
+        ],
+        "id": "janggu-1",
+        "slot": 1,
+        "icon": "assets/skills/janggu-1.png",
+        "damageType": "special",
+        "roleLabel": "기동 · 궁편"
+      },
+      {
+        "name": "잇는장단",
+        "cd": 8,
+        "desc": "직전과 다른 기술의 남은 재사용 시간을 줄입니다.",
+        "aim": "self",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "janggu",
+            "slot": 2
+          }
+        ],
+        "id": "janggu-2",
+        "slot": 2,
+        "icon": "assets/skills/janggu-2.png",
+        "damageType": "special",
+        "roleLabel": "순환 · 재사용 감소"
+      },
+      {
+        "name": "신명풀이",
+        "cd": 16,
+        "desc": "네 장단 후 신명 상태. 이동 추가타는 첫 적과 보스에게 온전한 피해, 나머지 적에게60% 피해. 장단 연결과 기술 순환 유지.",
+        "aim": "self",
+        "reach": 115,
+        "actions": [
+          {
+            "op": "profession",
+            "slug": "janggu",
+            "slot": 3
+          }
+        ],
+        "id": "janggu-3",
+        "slot": 3,
+        "icon": "assets/skills/janggu-3.png",
+        "damageType": "special",
+        "roleLabel": "궁극기 · 특수"
+      }
+    ]
+  }
+}

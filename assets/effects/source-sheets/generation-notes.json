@@ -1,0 +1,216 @@
+{
+  "method": "New transparent sprite sheets generated with image_gen, not recolored geometric atlases. Fixed 8x8 cell extraction; native source PNGs preserved.",
+  "commonPrompt": "Production transparent pixel art GAME VFX sprite sheet. EXACT uniform grid 8 columns x 8 rows (64 equal cells), square 2048x2048. Every row is ONE DIFFERENT animation, 8 successive motion frames left-to-right. All content inside its cell, 12% transparent padding. TRANSPARENT alpha background. NO text, labels, grid lines, scenery, characters or UI. Authentic finely drawn 16-bit Korean classic RPG game effects, crisp controlled pixels, tapered pointed hand-drawn shapes and little lively fragments, opaque bright cores with sparse colored pixels, no blur. Actual movement across frames: anticipation1, fastest bright attack2-4, trailing dissipation5-8. NO complete circles or ring outlines, NO generic geometric icons. Horizontal projectiles point RIGHT. Keep all eight row effects visually distinct and faithful. ",
+  "pairs": [
+    [
+      "hwarang",
+      "swordsman-hwando",
+      [
+        "Twin short sword cuts, overlapping pink-white tapered trails",
+        "Two diagonal crossing cuts, crossing at impact only",
+        "Fleeting pink petal dash trails left behind a fighter",
+        "Fast twin-blade dance, several short separate flower-petal blade crescents",
+        "A precise very thin horizontal sword draw with silver sparks",
+        "Brief metallic sword deflection sparks and a small diagonal slash",
+        "Quiet sheathing glint, small low steel sparks fading",
+        "A single extremely fast straight white hot iaido slash cutting horizontally"
+      ]
+    ],
+    [
+      "spearman",
+      "gaema-warrior",
+      [
+        "Three sequential thin spear thrust trails forward",
+        "Long staff broad sweeping trail with ocher dust",
+        "Poised spear-tip small vibrating glint and gold sparks",
+        "Strong long piercing spear tip with elongated tapered streak",
+        "Mounted heavy lance charge, long forward steel spear streak and dust",
+        "Mounted turning spear sweep, one oblique long tapered stroke",
+        "Galloping hoof dust tufts and brief rear speed streaks",
+        "Heavy mounted charge collision, sharp flying fragments and dust blast"
+      ]
+    ],
+    [
+      "woldo-warrior",
+      "royal-guard",
+      [
+        "Massive polearm crescent cut, thick curved ivory blade taper",
+        "Hooked polearm pulling stroke, crooked short golden trail",
+        "Polearm retreat parrying sweep thin long bronze trail",
+        "Two massive opposing polearm cuts then descending cleave",
+        "Shield BASH impact burst, sharp gold fragments (no shield icon)",
+        "Tiny steel glints that scatter outward as blade is blocked (no shield icon)",
+        "Protective warm gold translucent cloth wisps rising from both sides (no circle)",
+        "Heavy counterthrust, sharp silver spear trail and gold impact burst"
+      ]
+    ],
+    [
+      "archer",
+      "master-archer",
+      [
+        "One slim physical wooden arrow with feather fletching travels right",
+        "Three physical arrows fan outward, very thin wind trails",
+        "Retreating arrow leaving a curved pale wind wake",
+        "Strong piercing arrow, long white narrow wind streamer",
+        "Powerful glowing golden arrow point with slim aerodynamic streaks",
+        "Focused bow draw gathering tiny gold sparks into an arrow point",
+        "Very subtle silver moving sight glints, no crosshair icon",
+        "Divine piercing arrow, blazing gold arrowhead dragging luminous tapered feathers"
+      ]
+    ],
+    [
+      "mounted-archer",
+      "crossbowman",
+      [
+        "Rapid physical feathered arrows in flight, short white wind wake",
+        "A curved path physical arrow with soft wind tufts",
+        "Hoof dust tufts left behind, movement buffs not icons",
+        "Multiple swift feathered arrows streak diagonally right",
+        "Small metal crossbow bolt in flight, clearly a projectile",
+        "Heavy armor-piercing dark steel bolt with sharp white edge",
+        "Subtle metallic reload glints, little falling silver sparks",
+        "Stream of distinct silver bolts and thin short intermittent motion trails"
+      ]
+    ],
+    [
+      "gunner",
+      "musketeer",
+      [
+        "Musket orange muzzle fire with tiny forward bullet streak and smoke",
+        "Shotgun scatter flash and scattered tiny bright iron pellets",
+        "A soft violet gray billowing smoke puff expands then dissipates",
+        "Explosive bullet detonation, jagged orange fire and dark smoke",
+        "Precise long bright musket shot, small hot bullet and smoky wake",
+        "A dark iron round with hot white flecks, small sharp projectile",
+        "Fuse preparation, small burning orange spark embers and gray wisps",
+        "Three separate muzzle bursts in quick succession, orange hot bullets"
+      ]
+    ],
+    [
+      "cannoneer",
+      "tiger-hunter",
+      [
+        "Small black cannonball with orange smoky tail flying right",
+        "Cannon shell exploding into jagged iron fragments and orange fire",
+        "Ground brace dust settling and tiny hot cannon sparks",
+        "Three staggered powerful artillery firebursts and smoke plumes",
+        "Accurate iron bullet with narrow brown-gray smoky wake",
+        "Small realistic steel trap jaw snapping shut with dust, not an icon",
+        "Brief hunter focus glint and drifting amber sparks, no crosshair",
+        "A powerful hot iron bullet hit, bright small starburst and dark powder smoke"
+      ]
+    ],
+    [
+      "martial-artist",
+      "fist-master",
+      [
+        "Three rapid warm ivory fist impact streaks forward, no fist icon",
+        "Broad short palm-force blast, flowing cream pressure plume",
+        "Side-step ground dust and a short orange directional wake",
+        "Foot stomp with jagged earth dust and small rock fragments",
+        "Rapid successive compact fist impact streaks, each distinct",
+        "A strong armor-breaking palm blow, pointed golden pressure plume",
+        "Short dash afterimages made of ocher wind ribbons and dust",
+        "Massive final punch, concentrated white-gold blast forward with jagged sparks"
+      ]
+    ],
+    [
+      "taekkyeon",
+      "strongman",
+      [
+        "Low kick short curved ivory foot trail with small dust spray",
+        "Low sweeping hooking kick thin tan trail dragging ground dust",
+        "Parry sidestep a few loose cloth-like pale blue wind wisps",
+        "High heel counterkick long diagonal bright cream trail",
+        "Heavy hammer overhead strike to earth, dark rock chips and sparks",
+        "A straight fissure grows forward through earth ejecting small rocks",
+        "Grounded strength, tiny rising dust particles and gravel settling",
+        "Ground eruption, irregular rugged rocks and thick dust, no ring"
+      ]
+    ],
+    [
+      "spellcaster",
+      "taoist",
+      [
+        "Burning paper talisman with orange foxlike licking fire tails",
+        "A branching jagged purple-white lightning bolt traveling right",
+        "A few golden paper talismans flutter beside empty center, no shield",
+        "Five elemental small wisps spiral freely without forming a closed circle",
+        "A tiny serpentine dragon-shaped flame head trailing orange fire",
+        "Jagged pale blue ice shards erupt, then shatter into fragments",
+        "Forked cyan lightning lashes chaining rightward",
+        "Five elements change: wood leaves, fire embers, water wisps, gold sparks, earth chips"
+      ]
+    ],
+    [
+      "shaman",
+      "monk",
+      [
+        "Blue-white ghost foxfire with a pointed flame head and flowing ghost tail",
+        "Three fierce tiger claw cuts with white tips and pale amber tapered scratches",
+        "Two flowing translucent fox and tiger spirit wisps rising, no ring, no icons",
+        "Crossing ghost foxfire and tiger claws combine in a bright lavender-white burst",
+        "Small warm Buddhist light pearl with a long luminous golden wispy tail",
+        "Small ornate gold dharma blade wheel spinning with actual spokes, NOT a ring outline",
+        "Gentle golden lotus petals rise and dissolve into tiny healing lights",
+        "Ornate gold defensive dharma wheel rotating, substantial engraved blades"
+      ]
+    ],
+    [
+      "wanderer",
+      "righteous-bandit",
+      [
+        "Short dagger thrust silver point and compact diagonal slash",
+        "Two thrown slim daggers with dark handles and white motion tails",
+        "Swift shadowy dash wake like a torn cloth wisp",
+        "Dagger back attack two sharply angled short silver trails",
+        "Two alternating hooked dagger cuts, copper and silver tapered strokes",
+        "Hooked dagger pulling inward, crooked short bronze stroke",
+        "Thief smoke bomb purple gray billows spreading irregularly",
+        "Backstab concentrated short narrow silver cut and warm spark burst"
+      ]
+    ],
+    [
+      "assassin",
+      "executioner",
+      [
+        "Three tiny black steel needles leaving thin violet streaks",
+        "Physical black throwing star spins, silver highlighted pointed edges",
+        "Dark violet disappearing shadow wisps trailing away",
+        "Several narrow returning black blades curve toward the left",
+        "Three rapid RED execution sword cuts, thick tapered crimson strokes with hot white edges",
+        "Heavy broad execution blade descending diagonal RED cleave, not a physical weapon icon",
+        "Dark crimson flickering flame wisps climbing from both sides, no ring",
+        "Brutal chained RED cleaves striking successive angles, sharp crimson ribbons with bright ivory tips"
+      ]
+    ],
+    [
+      "musician",
+      "war-drummer",
+      [
+        "A short flowing green sound pressure ribbon with tiny musical golden flecks",
+        "Two out-of-time sound pulses, flowing mint brushstroke wisps",
+        "Small rising warm teal note-like glints and soft clothlike wind, no icons",
+        "Several interleaving flowing teal and gold sound ribbons into a bright burst",
+        "Forward strong military drum shock front, thick ocher dust pressure plume",
+        "Heavy drum broad front shock, golden ragged wind strokes hugging ground",
+        "Warm golden drumbeat buff wisps and sparks rising on two sides",
+        "Three powerful staggered military drum ground shock fronts and rocky dust"
+      ]
+    ],
+    [
+      "geomungo",
+      "janggu",
+      [
+        "Three parallel thin cyan plucked string vibrations shoot straight right",
+        "Several delicate cyan vibrating strings connecting left to right",
+        "Soft turquoise resonance trails and tiny silver glints drift up",
+        "Converging turquoise string vibrations SNAP outward into long tapered luminous ribbons",
+        "Left drumstick accent short salmon gold directional curved sound trail",
+        "Right drumstick counterbeat, opposite curved ivory salmon trail",
+        "Quick dancing ankle wind wisps with salmon-gold rhythmic sparks",
+        "Fast jubilant drum finale alternating salmon and golden brushstroke waves"
+      ]
+    ]
+  ]
+}

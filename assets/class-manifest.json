@@ -1,0 +1,226 @@
+[
+  {
+    "name": "검사",
+    "file": "assets/classes/swordsman.png",
+    "base": 0,
+    "adv": -1,
+    "mounted": false
+  },
+  {
+    "name": "철갑무사",
+    "file": "assets/classes/iron-warrior.png",
+    "base": 0,
+    "adv": 0,
+    "mounted": false
+  },
+  {
+    "name": "화랑",
+    "file": "assets/classes/hwarang.png",
+    "base": 0,
+    "adv": 1,
+    "mounted": false
+  },
+  {
+    "name": "검객",
+    "file": "assets/classes/swordsman-hwando.png",
+    "base": 0,
+    "adv": 2,
+    "mounted": false
+  },
+  {
+    "name": "창병",
+    "file": "assets/classes/spearman.png",
+    "base": 1,
+    "adv": -1,
+    "mounted": false
+  },
+  {
+    "name": "개마무사",
+    "file": "assets/classes/gaema-warrior.png",
+    "base": 1,
+    "adv": 0,
+    "mounted": true
+  },
+  {
+    "name": "월도무사",
+    "file": "assets/classes/woldo-warrior.png",
+    "base": 1,
+    "adv": 1,
+    "mounted": false
+  },
+  {
+    "name": "금군",
+    "file": "assets/classes/royal-guard.png",
+    "base": 1,
+    "adv": 2,
+    "mounted": false
+  },
+  {
+    "name": "궁수",
+    "file": "assets/classes/archer.png",
+    "base": 2,
+    "adv": -1,
+    "mounted": false
+  },
+  {
+    "name": "신궁",
+    "file": "assets/classes/master-archer.png",
+    "base": 2,
+    "adv": 0,
+    "mounted": false
+  },
+  {
+    "name": "궁기병",
+    "file": "assets/classes/mounted-archer.png",
+    "base": 2,
+    "adv": 1,
+    "mounted": true
+  },
+  {
+    "name": "쇠뇌병",
+    "file": "assets/classes/crossbowman.png",
+    "base": 2,
+    "adv": 2,
+    "mounted": false
+  },
+  {
+    "name": "포수",
+    "file": "assets/classes/gunner.png",
+    "base": 3,
+    "adv": -1,
+    "mounted": false
+  },
+  {
+    "name": "조총수",
+    "file": "assets/classes/musketeer.png",
+    "base": 3,
+    "adv": 0,
+    "mounted": false
+  },
+  {
+    "name": "화포장",
+    "file": "assets/classes/cannoneer.png",
+    "base": 3,
+    "adv": 1,
+    "mounted": false
+  },
+  {
+    "name": "착호포수",
+    "file": "assets/classes/tiger-hunter.png",
+    "base": 3,
+    "adv": 2,
+    "mounted": false
+  },
+  {
+    "name": "무예가",
+    "file": "assets/classes/martial-artist.png",
+    "base": 4,
+    "adv": -1,
+    "mounted": false
+  },
+  {
+    "name": "권법가",
+    "file": "assets/classes/fist-master.png",
+    "base": 4,
+    "adv": 0,
+    "mounted": false
+  },
+  {
+    "name": "택견꾼",
+    "file": "assets/classes/taekkyeon.png",
+    "base": 4,
+    "adv": 1,
+    "mounted": false
+  },
+  {
+    "name": "역사",
+    "file": "assets/classes/strongman.png",
+    "base": 4,
+    "adv": 2,
+    "mounted": false
+  },
+  {
+    "name": "술사",
+    "file": "assets/classes/spellcaster.png",
+    "base": 5,
+    "adv": -1,
+    "mounted": false
+  },
+  {
+    "name": "도사",
+    "file": "assets/classes/taoist.png",
+    "base": 5,
+    "adv": 0,
+    "mounted": false
+  },
+  {
+    "name": "무당",
+    "file": "assets/classes/shaman.png",
+    "base": 5,
+    "adv": 1,
+    "mounted": false
+  },
+  {
+    "name": "법승",
+    "file": "assets/classes/monk.png",
+    "base": 5,
+    "adv": 2,
+    "mounted": false
+  },
+  {
+    "name": "유랑객",
+    "file": "assets/classes/wanderer.png",
+    "base": 6,
+    "adv": -1,
+    "mounted": false
+  },
+  {
+    "name": "의적",
+    "file": "assets/classes/righteous-bandit.png",
+    "base": 6,
+    "adv": 0,
+    "mounted": false
+  },
+  {
+    "name": "자객",
+    "file": "assets/classes/assassin.png",
+    "base": 6,
+    "adv": 1,
+    "mounted": false
+  },
+  {
+    "name": "망나니",
+    "file": "assets/classes/executioner.png",
+    "base": 6,
+    "adv": 2,
+    "mounted": false
+  },
+  {
+    "name": "악공",
+    "file": "assets/classes/musician.png",
+    "base": 7,
+    "adv": -1,
+    "mounted": false
+  },
+  {
+    "name": "군악사",
+    "file": "assets/classes/war-drummer.png",
+    "base": 7,
+    "adv": 0,
+    "mounted": false
+  },
+  {
+    "name": "풍류객",
+    "file": "assets/classes/geomungo.png",
+    "base": 7,
+    "adv": 1,
+    "mounted": false
+  },
+  {
+    "name": "무악사",
+    "file": "assets/classes/janggu.png",
+    "base": 7,
+    "adv": 2,
+    "mounted": false
+  }
+]

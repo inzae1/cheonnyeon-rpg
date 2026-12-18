@@ -1,0 +1,2 @@
+Built-in image generation. Original transparent runtime pixel art asset.
+Prompt: A single adorable but restrained health potion for a classic Korean pixel RPG: short round ruby red glass bottle, warm tan cork, cream cloth tie, tiny ivory heart label, crisp chunky pixel clusters, dark brown outline, limited palette and three stepped shades. Front three-quarter view. Legible at32x32 and40x40, isolated transparent background, no text, numbers, frame, scenery, realism or glow.

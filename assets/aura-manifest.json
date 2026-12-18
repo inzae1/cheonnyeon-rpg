@@ -1,0 +1,43 @@
+{
+  "frameCount": 8,
+  "fps": 8,
+  "loop": true,
+  "effects": [
+    {
+      "name": "protection",
+      "gif": "assets/auras/protection.gif",
+      "atlas": "assets/auras/protection.png",
+      "usage": "shield/guard/counter/resist"
+    },
+    {
+      "name": "healing",
+      "gif": "assets/auras/healing.gif",
+      "atlas": "assets/auras/healing.png",
+      "usage": "heal/sanctuary"
+    },
+    {
+      "name": "might",
+      "gif": "assets/auras/might.gif",
+      "atlas": "assets/auras/might.png",
+      "usage": "attack/berserk/combo"
+    },
+    {
+      "name": "haste",
+      "gif": "assets/auras/haste.gif",
+      "atlas": "assets/auras/haste.png",
+      "usage": "haste/speed/reload/focus"
+    },
+    {
+      "name": "spirit",
+      "gif": "assets/auras/spirit.gif",
+      "atlas": "assets/auras/spirit.png",
+      "usage": "summon/spiritPower/curse"
+    },
+    {
+      "name": "harmony",
+      "gif": "assets/auras/harmony.gif",
+      "atlas": "assets/auras/harmony.png",
+      "usage": "musician buffs/melody"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "ids": [
+    "iron-warrior-0",
+    "iron-warrior-1",
+    "iron-warrior-2",
+    "iron-warrior-3",
+    "swordsman-hwando-0",
+    "swordsman-hwando-1",
+    "swordsman-hwando-2",
+    "swordsman-hwando-3",
+    "shaman-0",
+    "shaman-1",
+    "shaman-2",
+    "shaman-3",
+    "geomungo-0",
+    "geomungo-1",
+    "geomungo-2",
+    "geomungo-3",
+    "janggu-0",
+    "janggu-1",
+    "janggu-2",
+    "janggu-3"
+  ],
+  "frames": 20,
+  "fps": 10,
+  "capture": "actual casts; pressure/cut/resonance preloaded for consume skills, spirits preloaded for recall, movement chain preloaded for rhythm"
+}

@@ -1,0 +1,82 @@
+{
+  "mode": "built-in image generation",
+  "scenarioStyle": "Original runtime location-selection illustration for a classic Korean pixel action RPG. One clean full-bleed square scene. Bright charming but restrained 2D quarter-view hand pixel art, readable bold silhouettes, crisp chunky pixel clusters and stepped shading, harmonious grass green, warm ochre, dark ink outlines, muted teal shadows. Broad scene composition legible in a112px thumbnail and320px preview, subject centered and not cropped. Ancient Korea and Han frontier circa109–108 BCE: timber, rammed-earth fortifications, thatch, simple early iron-age clothing and armor, no Joseon palace architecture or tiled palace roofs, no guns/cannons, no modern objects. No lettering, text, interface, button, frame, watermark, photorealism, blur or gore. Illustrative game scene, not archaeological reconstruction or precise map.",
+  "wildlifeStyle": "New original square wildlife location preview for a charming classic Korean pixel fantasy RPG. Only animals and untouched natural landscape. Absolutely no people, hunters, soldiers, clothing, equipment, houses, villages, buildings, walls, towers, gates, flags, fences, bridges or artificial structures. Clean2D quarter-view hand-pixel art, crisp chunky pixels, bold readable cute animal silhouettes, stepped limited shading, grass green and warm ochre with dark ink outlines. Broad scene legible at112px and320px, full-body centered animals, no cropping, text, interface, frame, watermark, photorealism, blur or gore.",
+  "scenes": [
+    {
+      "id": "hunt-0",
+      "scene": "two gray wolves and one sandy wild dog in a wide open green meadow, distant rolling hills, a single oak tree, grass and wildflowers",
+      "style": "wildlifeStyle"
+    },
+    {
+      "id": "hunt-1",
+      "scene": "a red fox and a lynx in a bright woodland with ancient trees, orange leaves, a clear brook and moss",
+      "style": "wildlifeStyle"
+    },
+    {
+      "id": "hunt-2",
+      "scene": "a wild boar and a leopard in a wide natural rocky ravine, warm tan cliffs, a winding stream, shrubs and sparse grass",
+      "style": "wildlifeStyle"
+    },
+    {
+      "id": "hunt-3",
+      "scene": "a black bear and a brown bear outside a large natural stone cave, broad flat clearing, moss and ferns",
+      "style": "wildlifeStyle"
+    },
+    {
+      "id": "hunt-4",
+      "scene": "an orange tiger and a white tiger near a huge ancient sacred tree on a forested mountain slope, layered distant mountains and mist",
+      "style": "wildlifeStyle"
+    },
+    {
+      "id": "scenario-0",
+      "scene": "ancient frontier wooden watchpost and low earth rampart, spear sentries with brown iron-age equipment, dawn",
+      "style": "scenarioStyle"
+    },
+    {
+      "id": "scenario-1",
+      "scene": "wide border plain, small opposing ancient infantry formations in muted red and ochre, tall grass and distant hills",
+      "style": "scenarioStyle"
+    },
+    {
+      "id": "scenario-2",
+      "scene": "winding military supply road, ox cart and wooden crates, guards and low hills, no battle gore",
+      "style": "scenarioStyle"
+    },
+    {
+      "id": "scenario-3",
+      "scene": "steep northern mountain pass, narrow timber barricade above a rocky path, pine trees and scouts",
+      "style": "scenarioStyle"
+    },
+    {
+      "id": "scenario-4",
+      "scene": "Liaodong approach battlefield, ancient soldiers approaching a broad river crossing and earthworks, no precise real-world geography",
+      "style": "scenarioStyle"
+    },
+    {
+      "id": "scenario-5",
+      "scene": "ancient Han army encampment near shore, dark-red tents and wooden supply boats in distant water, cautious sentries",
+      "style": "scenarioStyle"
+    },
+    {
+      "id": "scenario-6",
+      "scene": "forward earthen fort with wooden palisade, tense flags and defenders, dusty approach",
+      "style": "scenarioStyle"
+    },
+    {
+      "id": "scenario-7",
+      "scene": "outer fields of ancient Wanggeom capital, farms and thatched houses outside long earthen walls, distant siege camps",
+      "style": "scenarioStyle"
+    },
+    {
+      "id": "scenario-8",
+      "scene": "ancient Wanggeom timber city gate set in thick rammed-earth walls, shields and defenders, late afternoon",
+      "style": "scenarioStyle"
+    },
+    {
+      "id": "scenario-9",
+      "scene": "last defense at ancient city wall, civilians retreating along an open safe lane while shield soldiers cover them, dusk, no triumph parade",
+      "style": "scenarioStyle"
+    }
+  ]
+}

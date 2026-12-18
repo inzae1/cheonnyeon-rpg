@@ -1,0 +1,130 @@
+{
+  "swordsman": [
+    "cut",
+    "#ffe7a2"
+  ],
+  "iron-warrior": [
+    "crushblade",
+    "#b6dbff"
+  ],
+  "hwarang": [
+    "dual",
+    "#ffbdd0"
+  ],
+  "swordsman-hwando": [
+    "draw",
+    "#e6faff"
+  ],
+  "spearman": [
+    "spear",
+    "#dce8d0"
+  ],
+  "gaema-warrior": [
+    "lance",
+    "#b6ccdf"
+  ],
+  "woldo-warrior": [
+    "crescent",
+    "#6ed5bc"
+  ],
+  "royal-guard": [
+    "shieldbash",
+    "#b7d7ff"
+  ],
+  "archer": [
+    "arrow",
+    "#d8b76b"
+  ],
+  "master-archer": [
+    "longarrow",
+    "#fcf2c6"
+  ],
+  "mounted-archer": [
+    "arrows",
+    "#b6e6b3"
+  ],
+  "crossbowman": [
+    "bolts",
+    "#d1d9e5"
+  ],
+  "gunner": [
+    "bullet",
+    "#f2ce8c"
+  ],
+  "musketeer": [
+    "piercebullet",
+    "#f3dda4"
+  ],
+  "cannoneer": [
+    "blast",
+    "#ffa350"
+  ],
+  "tiger-hunter": [
+    "aimshot",
+    "#eee5bf"
+  ],
+  "martial-artist": [
+    "fist",
+    "#f8cc84"
+  ],
+  "fist-master": [
+    "fists",
+    "#ffbc79"
+  ],
+  "taekkyeon": [
+    "kick",
+    "#b6edc7"
+  ],
+  "strongman": [
+    "smash",
+    "#ddbd9a"
+  ],
+  "spellcaster": [
+    "paper",
+    "#d4c0ff"
+  ],
+  "taoist": [
+    "seals",
+    "#a5def0"
+  ],
+  "shaman": [
+    "spirit",
+    "#efb5dd"
+  ],
+  "monk": [
+    "lotus",
+    "#ffe3a0"
+  ],
+  "wanderer": [
+    "dagger",
+    "#d6cdb4"
+  ],
+  "righteous-bandit": [
+    "daggers",
+    "#9fe0b2"
+  ],
+  "assassin": [
+    "stars",
+    "#c9b4eb"
+  ],
+  "executioner": [
+    "execution",
+    "#ef343d"
+  ],
+  "musician": [
+    "sound",
+    "#ade2d5"
+  ],
+  "war-drummer": [
+    "quake",
+    "#edc681"
+  ],
+  "geomungo": [
+    "strings",
+    "#8fe6df"
+  ],
+  "janggu": [
+    "beats",
+    "#ffc5b4"
+  ]
+}

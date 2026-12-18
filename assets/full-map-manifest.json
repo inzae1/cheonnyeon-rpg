@@ -1,0 +1,104 @@
+[
+  {
+    "key": "hunt-0",
+    "name": "늑대의 초원",
+    "brief": "Broad open meadow with scattered wolf territories and only fragments of worn paths; NOT a loop or star. A western creek and irregular forest boundaries; central ground mostly roadless.",
+    "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-05136b93-1422-43d9-bc7c-8b27a4ec9319.png"
+  },
+  {
+    "key": "hunt-1",
+    "name": "여우의 숲",
+    "brief": "Dense layered Korean forest, two branching paths that reunite around a wooded island. Asymmetric forked forest lanes, silver birches, pink shrubs and small secret clearings; no circular ring road.",
+    "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-6eb7940c-5ed8-4853-8320-fb9d18a00f36.png"
+  },
+  {
+    "key": "hunt-2",
+    "name": "맹수의 계곡",
+    "brief": "Long bent canyon descending through three broad hunting basins. Continuous gray rocky canyon walls separate parallel stretches; sandy switchbacks, boulders, dry creek beds. Not an open meadow network.",
+    "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-c578bc14-39b1-47fe-86d3-efd1ac9bfc9b.png"
+  },
+  {
+    "key": "hunt-3",
+    "name": "곰의 동굴",
+    "brief": "Actual cave interior: irregular rocky chambers joined by dark tunnels, larger central den, side chambers and a lower exit. Mossy stone floors and deep dark rock walls, no forest road ring. Bright readable classic pixel art, no UI or monsters.",
+    "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-c018adcb-dd95-40de-99f0-e8ef5ed3a3c8.png"
+  },
+  {
+    "key": "hunt-4",
+    "name": "신단수 산맥",
+    "brief": "Ascending Korean mountain ridges and zigzag passes, high rocky plateaus, one sacred white-blossom tree at the upper summit, stone cairns. Cliff terraces shape an S-shaped climb, not flat forest paths.",
+    "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-c3100538-517d-40c5-8623-4cdbb2298b21.png"
+  },
+  {
+    "key": "scenario-0",
+    "name": "국경 초소",
+    "brief": "Small border outpost at a T junction. One road from the southern entry splits toward a northern timber watch post and a western sentry clearing. Wooden barricades and watchtower, no generic ring.",
+    "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-2c478856-8ae2-4643-9ee8-e425908c4956.png"
+  },
+  {
+    "key": "scenario-1",
+    "name": "국경 평야",
+    "brief": "Very wide roadless border plain, opposing military lines on east and west, tall grass patches and shallow earthworks. Only a faint horizontal track; the main battlefield is open, not a path maze.",
+    "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-b23fc550-29ad-4154-96d7-9e80ab1d252c.png"
+  },
+  {
+    "key": "scenario-2",
+    "name": "보급로",
+    "brief": "A winding S-shaped military supply road through forest, two wide convoy stopping places, carts/crates/tents beside road. Route enters northwest and leaves southeast; no circular arena or star junction.",
+    "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-370494bd-f8ca-4def-a65b-ecc035417772.png"
+  },
+  {
+    "key": "scenario-3",
+    "name": "북방 산길",
+    "brief": "Narrow northern mountain switchbacks between rocky ledges, one sheltered broad pass halfway up, pine forest outside. A long winding ascent with no central crossroad.",
+    "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-4ec9dc3d-499f-4492-b250-13a31d3c9c28.png"
+  },
+  {
+    "key": "scenario-4",
+    "name": "요동 전선",
+    "brief": "An oblique military front with a broken earthwork line separating western staging area from eastern battle clearings, three breaches and flanking approaches. Open dirt and grass, no symmetric road ring.",
+    "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-2664c493-a1a4-4c5f-95bd-4bd8e5c60d61.png"
+  },
+  {
+    "key": "scenario-5",
+    "name": "적군 주둔지",
+    "brief": "Asymmetrical enemy camp with separate tent clusters and supply yard, narrow lanes opening into two broad mustering grounds. Entrances from southwest and northeast. No forest loop or identical six pads.",
+    "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-c836aa59-83d7-4b06-857f-4ab398759f84.png"
+  },
+  {
+    "key": "scenario-6",
+    "name": "전방 요새",
+    "brief": "A timber frontier fortress with a southern gate choke, broad inner courtyard and side passages inside palisades. Rectangular but weathered fort enclosure, NOT a circular forest trail. Keep central southern gate passage open.",
+    "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-a04afbbf-d58e-49b3-a951-de1190cb29a8.png"
+  },
+  {
+    "key": "scenario-7",
+    "name": "왕검성 외곽",
+    "brief": "Ancient Korean city outskirts: irregular farm lanes between thatched houses, small fields and an outer city wall at upper edge. Several open village battle squares linked by crooked lanes, distinct from forest paths.",
+    "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-3d1d051b-bd3f-4184-b0c8-4f14425f1490.png"
+  },
+  {
+    "key": "scenario-8",
+    "name": "왕검성 성문",
+    "brief": "A broad straight north-south approach to a monumental ancient Korean city gate and long stone ramparts across upper edge. Side staging yards on left/right, one wide central avenue, NOT winding forest roads.",
+    "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-0acb57f0-d205-486a-9b7c-b567d92165c6.png"
+  },
+  {
+    "key": "scenario-9",
+    "name": "최후의 전투",
+    "brief": "Final battle within a breached outer city defense, broken barricades creating two connected fronts and an upper command clearing. Trampled earth, rubble and fallen flags on edges, bright readable daylight, no copied ring map.",
+    "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-fa6a1ed4-e42f-49e9-84c4-f2ae76881eb8.png"
+  },
+  {
+    "key": "town-0",
+    "name": "왕검성 마을",
+    "brief": "Actual ancient Korean village: irregular hanok/thatched houses around a central dirt market plaza, short crooked side lanes, smithy, well, market stalls, kitchen gardens. Buildings and yards form neighborhoods, not forest battle camps.",
+    "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-58eb729c-9072-40b3-8a65-704a066252a6.png"
+  },
+  {
+    "key": "raid-0",
+    "name": "태고의 웅호",
+    "brief": "One huge sacred Korean forest boss arena with broken stone paving, ancient stone cairns and giant sacred tree to north, one southern approach splitting around arena. Broad mostly empty arena, not a many-room hunting route.",
+    "path": "/Users/inzae/.codex/generated_images/01a22ab2-dbdc-7631-9c51-cbd4462034d1/exec-54bac9ec-d94e-4bb7-acc7-270b044acb86.png"
+  }
+]

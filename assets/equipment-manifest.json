@@ -1,0 +1,34 @@
+{
+  "runtimeUsage": "inventory icons and per-slot stats only; character appearance unchanged",
+  "slots": [
+    "weapon",
+    "body",
+    "arms",
+    "legs",
+    "feet"
+  ],
+  "materials": [
+    "cloth",
+    "leather",
+    "lamellar",
+    "iron"
+  ],
+  "icons": [
+    "assets/equipment/iron-legs-icon.png",
+    "assets/equipment/leather-legs-icon.png",
+    "assets/equipment/lamellar-feet-icon.png",
+    "assets/equipment/leather-body-icon.png",
+    "assets/equipment/cloth-feet-icon.png",
+    "assets/equipment/iron-body-icon.png",
+    "assets/equipment/iron-arms-icon.png",
+    "assets/equipment/leather-arms-icon.png",
+    "assets/equipment/iron-feet-icon.png",
+    "assets/equipment/cloth-body-icon.png",
+    "assets/equipment/leather-feet-icon.png",
+    "assets/equipment/lamellar-legs-icon.png",
+    "assets/equipment/cloth-arms-icon.png",
+    "assets/equipment/cloth-legs-icon.png",
+    "assets/equipment/lamellar-arms-icon.png",
+    "assets/equipment/lamellar-body-icon.png"
+  ]
+}

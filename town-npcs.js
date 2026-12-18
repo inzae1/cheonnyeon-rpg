@@ -1,0 +1,7 @@
+/* Independent village NPC art; never substituted with a player profession. */
+const TOWN_NPC_IDS=['forge','training','board','supply','storage'],townNPCImages={},townNPCSprites={};
+function townNPCAssetURL(id){return 'assets/town/npcs/'+id+'.png'}
+function prepareTownNPCSprite(im){const sample=make(im.width,im.height,z=>z.drawImage(im,0,0)),z=sample.getContext('2d'),data=z.getImageData(0,0,im.width,im.height).data;let left=im.width,top=im.height,right=-1,bottom=-1;for(let y=0;y<im.height;y++)for(let x=0;x<im.width;x++){if(data[(y*im.width+x)*4+3]<24)continue;left=Math.min(left,x);right=Math.max(right,x);top=Math.min(top,y);bottom=Math.max(bottom,y)}if(right<left)throw new Error('NPC 이미지가 비어 있습니다.');const width=right-left+1,height=bottom-top+1,scale=Math.min(108/width,108/height),w=Math.round(width*scale),h=Math.round(height*scale);return make(128,128,c=>{c.imageSmoothingEnabled=false;c.drawImage(im,left,top,width,height,Math.round((128-w)/2),120-h,w,h)})}
+function loadTownNPCs(){return Promise.all(TOWN_NPC_IDS.map(id=>readRuntimeImage(id,townNPCAssetURL(id),townNPCImages).then(()=>{townNPCSprites[id]=prepareTownNPCSprite(townNPCImages[id])})))}
+function townNPCSprite(id){return townNPCSprites[id]}
+function paintTownNPC(canvas,id){const z=canvas.getContext('2d'),im=townNPCSprite(id);z.clearRect(0,0,canvas.width,canvas.height);z.imageSmoothingEnabled=false;if(im){const size=Math.min(canvas.width,canvas.height);z.drawImage(im,Math.round((canvas.width-size)/2),Math.round((canvas.height-size)/2),size,size)}}

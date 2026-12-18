@@ -1,0 +1,281 @@
+[
+  {
+    "name": "검사",
+    "file": "assets/classes/swordsman.png",
+    "base": 0,
+    "adv": -1,
+    "mounted": false,
+    "slug": "swordsman",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: single one-handed sword slash: wind sword arm back, cut horizontally, lower sword follow-through. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "화랑",
+    "file": "assets/classes/hwarang.png",
+    "base": 0,
+    "adv": 1,
+    "mounted": false,
+    "slug": "hwarang",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: two swords: cross blades in windup, spread both arms in a fast double slash, recover both swords. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "검객",
+    "file": "assets/classes/swordsman-hwando.png",
+    "base": 0,
+    "adv": 2,
+    "mounted": false,
+    "slug": "swordsman-hwando",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: curved hwando: sheathed low ready, draw sword across front for contact, extended low follow-through. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "창병",
+    "file": "assets/classes/spearman.png",
+    "base": 1,
+    "adv": -1,
+    "mounted": false,
+    "slug": "spearman",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: long straight spear: retract spear with both hands, powerful forward thrust, pull spear back. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "개마무사",
+    "file": "assets/classes/gaema-warrior.png",
+    "base": 1,
+    "adv": 0,
+    "mounted": true,
+    "slug": "gaema-warrior",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. This character MUST remain mounted: draw the entire SAME horse and rider in EVERY frame. Walk frames change horse leg positions and rider bobs naturally. In death frames horse kneels then horse and rider slump together safely, no gore. Attack details: mounted lance: horse braces and rider draws cavalry lance back, rider thrusts lance forward as horse steps, recover lance; no dismount. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "월도무사",
+    "file": "assets/classes/woldo-warrior.png",
+    "base": 1,
+    "adv": 1,
+    "mounted": false,
+    "slug": "woldo-warrior",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: long crescent woldo glaive: raise the crescent blade, sweep across body, lower blade in follow-through. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "금군",
+    "file": "assets/classes/royal-guard.png",
+    "base": 1,
+    "adv": 2,
+    "mounted": false,
+    "slug": "royal-guard",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: spear and round shield: brace shield, thrust spear around shield, recover; keep shield on arm. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "궁수",
+    "file": "assets/classes/archer.png",
+    "base": 2,
+    "adv": -1,
+    "mounted": false,
+    "slug": "archer",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: simple bow: visibly draw bowstring with arrow, release arrow while holding bow out, return drawing hand. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "신궁",
+    "file": "assets/classes/master-archer.png",
+    "base": 2,
+    "adv": 0,
+    "mounted": false,
+    "slug": "master-archer",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: ornate Korean horn bow: draw arrow and bowstring to cheek, release arrow, recover drawing arm. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "궁기병",
+    "file": "assets/classes/mounted-archer.png",
+    "base": 2,
+    "adv": 1,
+    "mounted": true,
+    "slug": "mounted-archer",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. This character MUST remain mounted: draw the entire SAME horse and rider in EVERY frame. Walk frames change horse leg positions and rider bobs naturally. In death frames horse kneels then horse and rider slump together safely, no gore. Attack details: mounted bow: horse walking in top row; rider draws bowstring to cheek, releases while in saddle, recovers bow; no dismount. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "쇠뇌병",
+    "file": "assets/classes/crossbowman.png",
+    "base": 2,
+    "adv": 2,
+    "mounted": false,
+    "slug": "crossbowman",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: horizontal repeating crossbow: aim crossbow forward, recoil as shot releases, operate reload lever. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "포수",
+    "file": "assets/classes/gunner.png",
+    "base": 3,
+    "adv": -1,
+    "mounted": false,
+    "slug": "gunner",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: short early wooden firearm: raise and aim firearm, recoil visibly at firing, lower gun for reload. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "조총수",
+    "file": "assets/classes/musketeer.png",
+    "base": 3,
+    "adv": 0,
+    "mounted": false,
+    "slug": "musketeer",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: long wooden matchlock: bring stock to shoulder, recoil on firing, reload with muzzle angled up. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "화포장",
+    "file": "assets/classes/cannoneer.png",
+    "base": 3,
+    "adv": 1,
+    "mounted": false,
+    "slug": "cannoneer",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: thick heavy portable hand cannon: brace both hands and bend knees, strong recoil backwards on firing, lower cannon to recover. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "착호포수",
+    "file": "assets/classes/tiger-hunter.png",
+    "base": 3,
+    "adv": 2,
+    "mounted": false,
+    "slug": "tiger-hunter",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: extra long hunting rifle: steady rifle to shoulder, recoil when firing, lower muzzle and reload. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "무예가",
+    "file": "assets/classes/martial-artist.png",
+    "base": 4,
+    "adv": -1,
+    "mounted": false,
+    "slug": "martial-artist",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: wrapped fists: draw right fist back, extend punch with body lean, recover both fists. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "권법가",
+    "file": "assets/classes/fist-master.png",
+    "base": 4,
+    "adv": 0,
+    "mounted": false,
+    "slug": "fist-master",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: large knuckle gauntlets: cross guard windup, powerful forward gauntlet punch, pull back into guard. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "택견꾼",
+    "file": "assets/classes/taekkyeon.png",
+    "base": 4,
+    "adv": 1,
+    "mounted": false,
+    "slug": "taekkyeon",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: Korean taekkyeon leg-wrap fighter: weight on back leg, extend a high front kick, place leg down into balance; no weapons. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "역사",
+    "file": "assets/classes/strongman.png",
+    "base": 4,
+    "adv": 2,
+    "mounted": false,
+    "slug": "strongman",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: heavy two-handed iron mace: lift huge mace using both hands, swing mace down and across, recover low. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "술사",
+    "file": "assets/classes/spellcaster.png",
+    "base": 5,
+    "adv": -1,
+    "mounted": false,
+    "slug": "spellcaster",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: paper talismans: draw paper hand back, extend talisman forward with free palm out, return paper hand. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "도사",
+    "file": "assets/classes/taoist.png",
+    "base": 5,
+    "adv": 0,
+    "mounted": false,
+    "slug": "taoist",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: Taoist paper ritual: raise talisman above shoulder, thrust talisman hand forward while other hand forms a gesture, recover robes. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "무당",
+    "file": "assets/classes/shaman.png",
+    "base": 5,
+    "adv": 1,
+    "mounted": false,
+    "slug": "shaman",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: bell and ritual knife: lift bell and draw ritual knife back, shake bell and sweep small knife, recover both hands. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "법승",
+    "file": "assets/classes/monk.png",
+    "base": 5,
+    "adv": 2,
+    "mounted": false,
+    "slug": "monk",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: ringed staff and prayer beads: raise ringed staff with beads visible, strike staff down in front, recover upright staff. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "유랑객",
+    "file": "assets/classes/wanderer.png",
+    "base": 6,
+    "adv": -1,
+    "mounted": false,
+    "slug": "wanderer",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: small dagger: crouch and retract dagger, short forward dagger stab, return low guard. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "의적",
+    "file": "assets/classes/righteous-bandit.png",
+    "base": 6,
+    "adv": 0,
+    "mounted": false,
+    "slug": "righteous-bandit",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: two short daggers: wind both arms back, double diagonal dagger slash, recover daggers. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "자객",
+    "file": "assets/classes/assassin.png",
+    "base": 6,
+    "adv": 1,
+    "mounted": false,
+    "slug": "assassin",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: throwing stars and darts: retract throwing arm with visible star, extend arm in throwing motion, recover hand to belt. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "망나니",
+    "file": "assets/classes/executioner.png",
+    "base": 6,
+    "adv": 2,
+    "mounted": false,
+    "slug": "executioner",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: wide execution sword: raise broad sword over shoulder, heavy diagonal chop, low follow-through. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "악공",
+    "file": "assets/classes/musician.png",
+    "base": 7,
+    "adv": -1,
+    "mounted": false,
+    "slug": "musician",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: small waist drum and sticks: raise one drumstick, strike the drum head visibly, recover stick. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "군악사",
+    "file": "assets/classes/war-drummer.png",
+    "base": 7,
+    "adv": 0,
+    "mounted": false,
+    "slug": "war-drummer",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: large round war drum with TWO drumsticks: lift both sticks, strike the drum face with both, rebound sticks. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "풍류객",
+    "file": "assets/classes/geomungo.png",
+    "base": 7,
+    "adv": 1,
+    "mounted": false,
+    "slug": "geomungo",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: long horizontal geomungo zither: raise plucking hand, pluck strings clearly while other hand presses fret, recover hand; keep zither horizontal. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  },
+  {
+    "name": "무악사",
+    "file": "assets/classes/janggu.png",
+    "base": 7,
+    "adv": 2,
+    "mounted": false,
+    "slug": "janggu",
+    "prompt": "Create a production animation SPRITE SHEET of the EXACT character in the reference image. Preserve face, chunky classic Korean pixel art, color palette, clothing and exact weapon/instrument identity. Transparent background. EXACTLY 12 full-body poses arranged EXACTLY 6 equal columns by 2 equal rows. Consistent body scale and feet baseline across cells, generous transparent margins so no weapon leaves its cell. 2.7-head character proportions, small pixel eyes, restrained face, visible square pixel clusters, 3-tone shading, no antialiasing or glossy detail. Top row left to right: 1 idle ready stance; 2 breathing idle slightly different; 3 walking left foot forward; 4 walking feet passing; 5 walking right foot forward; 6 walking feet passing with opposite arms. Bottom row left to right: 7 attack WINDUP; 8 attack CONTACT or RELEASE with a clearly different arm/leg/weapon position; 9 attack RECOVERY; 10 recoil on receiving a hit; 11 beginning to fall or kneel; 12 collapsed on the ground, eyes closed, weapon still visible. Character stays on foot, no mounts. Attack details: hourglass janggu drum and sticks: lift right stick and left mallet, strike opposite drum heads, rebound both arms. Keep front three-quarter view consistent. No projectile effects, no flashes, no flames, no blood, no scenery, no floor, no shadows, no text, no grid lines. Every cell contains ONE pose of this SAME character, not different characters. Make actual limb and weapon poses change; do not simply shift the identical standing image."
+  }
+]

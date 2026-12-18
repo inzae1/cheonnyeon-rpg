@@ -1,0 +1,646 @@
+{
+  "version": "0.9.5",
+  "source": "newly drawn effect frames, native icon frame",
+  "skills": [
+    {
+      "id": "swordsman-0",
+      "name": "잇기베기",
+      "file": "assets/skills/swordsman-0.png"
+    },
+    {
+      "id": "swordsman-1",
+      "name": "칼길내기",
+      "file": "assets/skills/swordsman-1.png"
+    },
+    {
+      "id": "swordsman-2",
+      "name": "맞받는 칼",
+      "file": "assets/skills/swordsman-2.png"
+    },
+    {
+      "id": "swordsman-3",
+      "name": "검로개척",
+      "file": "assets/skills/swordsman-3.png"
+    },
+    {
+      "id": "iron-warrior-0",
+      "name": "대검선풍",
+      "file": "assets/skills/iron-warrior-0.png"
+    },
+    {
+      "id": "iron-warrior-1",
+      "name": "몰아베기",
+      "file": "assets/skills/iron-warrior-1.png"
+    },
+    {
+      "id": "iron-warrior-2",
+      "name": "철갑진군",
+      "file": "assets/skills/iron-warrior-2.png"
+    },
+    {
+      "id": "iron-warrior-3",
+      "name": "천지분쇄",
+      "file": "assets/skills/iron-warrior-3.png"
+    },
+    {
+      "id": "hwarang-0",
+      "name": "꽃길쌍참",
+      "file": "assets/skills/hwarang-0.png"
+    },
+    {
+      "id": "hwarang-1",
+      "name": "교차검무",
+      "file": "assets/skills/hwarang-1.png"
+    },
+    {
+      "id": "hwarang-2",
+      "name": "낙화보",
+      "file": "assets/skills/hwarang-2.png"
+    },
+    {
+      "id": "hwarang-3",
+      "name": "백화윤무",
+      "file": "assets/skills/hwarang-3.png"
+    },
+    {
+      "id": "swordsman-hwando-0",
+      "name": "초식각인",
+      "file": "assets/skills/swordsman-hwando-0.png"
+    },
+    {
+      "id": "swordsman-hwando-1",
+      "name": "칼집받기",
+      "file": "assets/skills/swordsman-hwando-1.png"
+    },
+    {
+      "id": "swordsman-hwando-2",
+      "name": "정중동",
+      "file": "assets/skills/swordsman-hwando-2.png"
+    },
+    {
+      "id": "swordsman-hwando-3",
+      "name": "일선발도",
+      "file": "assets/skills/swordsman-hwando-3.png"
+    },
+    {
+      "id": "spearman-0",
+      "name": "삼절찌름",
+      "file": "assets/skills/spearman-0.png"
+    },
+    {
+      "id": "spearman-1",
+      "name": "창대후리기",
+      "file": "assets/skills/spearman-1.png"
+    },
+    {
+      "id": "spearman-2",
+      "name": "창끝대기",
+      "file": "assets/skills/spearman-2.png"
+    },
+    {
+      "id": "spearman-3",
+      "name": "일렬꿰기",
+      "file": "assets/skills/spearman-3.png"
+    },
+    {
+      "id": "gaema-warrior-0",
+      "name": "기창돌파",
+      "file": "assets/skills/gaema-warrior-0.png"
+    },
+    {
+      "id": "gaema-warrior-1",
+      "name": "고삐선회",
+      "file": "assets/skills/gaema-warrior-1.png"
+    },
+    {
+      "id": "gaema-warrior-2",
+      "name": "철기보폭",
+      "file": "assets/skills/gaema-warrior-2.png"
+    },
+    {
+      "id": "gaema-warrior-3",
+      "name": "전열붕괴",
+      "file": "assets/skills/gaema-warrior-3.png"
+    },
+    {
+      "id": "woldo-warrior-0",
+      "name": "반월끝베기",
+      "file": "assets/skills/woldo-warrior-0.png"
+    },
+    {
+      "id": "woldo-warrior-1",
+      "name": "갈고리걸이",
+      "file": "assets/skills/woldo-warrior-1.png"
+    },
+    {
+      "id": "woldo-warrior-2",
+      "name": "장병물림",
+      "file": "assets/skills/woldo-warrior-2.png"
+    },
+    {
+      "id": "woldo-warrior-3",
+      "name": "언월양단",
+      "file": "assets/skills/woldo-warrior-3.png"
+    },
+    {
+      "id": "royal-guard-0",
+      "name": "방패밀이",
+      "file": "assets/skills/royal-guard-0.png"
+    },
+    {
+      "id": "royal-guard-1",
+      "name": "철벽정면",
+      "file": "assets/skills/royal-guard-1.png"
+    },
+    {
+      "id": "royal-guard-2",
+      "name": "호위진",
+      "file": "assets/skills/royal-guard-2.png"
+    },
+    {
+      "id": "royal-guard-3",
+      "name": "금위반격",
+      "file": "assets/skills/royal-guard-3.png"
+    },
+    {
+      "id": "archer-0",
+      "name": "겹시위",
+      "file": "assets/skills/archer-0.png"
+    },
+    {
+      "id": "archer-1",
+      "name": "벌림살",
+      "file": "assets/skills/archer-1.png"
+    },
+    {
+      "id": "archer-2",
+      "name": "물러쏘기",
+      "file": "assets/skills/archer-2.png"
+    },
+    {
+      "id": "archer-3",
+      "name": "꿰뚫는 살",
+      "file": "assets/skills/archer-3.png"
+    },
+    {
+      "id": "master-archer-0",
+      "name": "맥짚는 살",
+      "file": "assets/skills/master-archer-0.png"
+    },
+    {
+      "id": "master-archer-1",
+      "name": "호흡고정",
+      "file": "assets/skills/master-archer-1.png"
+    },
+    {
+      "id": "master-archer-2",
+      "name": "시야열기",
+      "file": "assets/skills/master-archer-2.png"
+    },
+    {
+      "id": "master-archer-3",
+      "name": "천궁일시",
+      "file": "assets/skills/master-archer-3.png"
+    },
+    {
+      "id": "mounted-archer-0",
+      "name": "주행연사",
+      "file": "assets/skills/mounted-archer-0.png"
+    },
+    {
+      "id": "mounted-archer-1",
+      "name": "반주사격",
+      "file": "assets/skills/mounted-archer-1.png"
+    },
+    {
+      "id": "mounted-archer-2",
+      "name": "고삐늦추기",
+      "file": "assets/skills/mounted-archer-2.png"
+    },
+    {
+      "id": "mounted-archer-3",
+      "name": "질풍횡단",
+      "file": "assets/skills/mounted-archer-3.png"
+    },
+    {
+      "id": "crossbowman-0",
+      "name": "연발노전",
+      "file": "assets/skills/crossbowman-0.png"
+    },
+    {
+      "id": "crossbowman-1",
+      "name": "철갑노전",
+      "file": "assets/skills/crossbowman-1.png"
+    },
+    {
+      "id": "crossbowman-2",
+      "name": "급속장전",
+      "file": "assets/skills/crossbowman-2.png"
+    },
+    {
+      "id": "crossbowman-3",
+      "name": "고정연노",
+      "file": "assets/skills/crossbowman-3.png"
+    },
+    {
+      "id": "gunner-0",
+      "name": "화승사격",
+      "file": "assets/skills/gunner-0.png"
+    },
+    {
+      "id": "gunner-1",
+      "name": "근접산탄",
+      "file": "assets/skills/gunner-1.png"
+    },
+    {
+      "id": "gunner-2",
+      "name": "연막이탈",
+      "file": "assets/skills/gunner-2.png"
+    },
+    {
+      "id": "gunner-3",
+      "name": "화약파열탄",
+      "file": "assets/skills/gunner-3.png"
+    },
+    {
+      "id": "musketeer-0",
+      "name": "정조준탄",
+      "file": "assets/skills/musketeer-0.png"
+    },
+    {
+      "id": "musketeer-1",
+      "name": "철환교체",
+      "file": "assets/skills/musketeer-1.png"
+    },
+    {
+      "id": "musketeer-2",
+      "name": "화승손질",
+      "file": "assets/skills/musketeer-2.png"
+    },
+    {
+      "id": "musketeer-3",
+      "name": "삼단조총",
+      "file": "assets/skills/musketeer-3.png"
+    },
+    {
+      "id": "cannoneer-0",
+      "name": "곡사포탄",
+      "file": "assets/skills/cannoneer-0.png"
+    },
+    {
+      "id": "cannoneer-1",
+      "name": "유산탄",
+      "file": "assets/skills/cannoneer-1.png"
+    },
+    {
+      "id": "cannoneer-2",
+      "name": "포가고정",
+      "file": "assets/skills/cannoneer-2.png"
+    },
+    {
+      "id": "cannoneer-3",
+      "name": "축차포격",
+      "file": "assets/skills/cannoneer-3.png"
+    },
+    {
+      "id": "tiger-hunter-0",
+      "name": "추적철탄",
+      "file": "assets/skills/tiger-hunter-0.png"
+    },
+    {
+      "id": "tiger-hunter-1",
+      "name": "쇠덫놓기",
+      "file": "assets/skills/tiger-hunter-1.png"
+    },
+    {
+      "id": "tiger-hunter-2",
+      "name": "급소관찰",
+      "file": "assets/skills/tiger-hunter-2.png"
+    },
+    {
+      "id": "tiger-hunter-3",
+      "name": "착호필살",
+      "file": "assets/skills/tiger-hunter-3.png"
+    },
+    {
+      "id": "martial-artist-0",
+      "name": "잇단권",
+      "file": "assets/skills/martial-artist-0.png"
+    },
+    {
+      "id": "martial-artist-1",
+      "name": "밀어치기",
+      "file": "assets/skills/martial-artist-1.png"
+    },
+    {
+      "id": "martial-artist-2",
+      "name": "엇딛기",
+      "file": "assets/skills/martial-artist-2.png"
+    },
+    {
+      "id": "martial-artist-3",
+      "name": "진각울림",
+      "file": "assets/skills/martial-artist-3.png"
+    },
+    {
+      "id": "fist-master-0",
+      "name": "쇄도연권",
+      "file": "assets/skills/fist-master-0.png"
+    },
+    {
+      "id": "fist-master-1",
+      "name": "파갑장",
+      "file": "assets/skills/fist-master-1.png"
+    },
+    {
+      "id": "fist-master-2",
+      "name": "촌보밀착",
+      "file": "assets/skills/fist-master-2.png"
+    },
+    {
+      "id": "fist-master-3",
+      "name": "백열종권",
+      "file": "assets/skills/fist-master-3.png"
+    },
+    {
+      "id": "taekkyeon-0",
+      "name": "발등차기",
+      "file": "assets/skills/taekkyeon-0.png"
+    },
+    {
+      "id": "taekkyeon-1",
+      "name": "발목걸이",
+      "file": "assets/skills/taekkyeon-1.png"
+    },
+    {
+      "id": "taekkyeon-2",
+      "name": "흘림새",
+      "file": "assets/skills/taekkyeon-2.png"
+    },
+    {
+      "id": "taekkyeon-3",
+      "name": "되차기",
+      "file": "assets/skills/taekkyeon-3.png"
+    },
+    {
+      "id": "strongman-0",
+      "name": "철퇴낙하",
+      "file": "assets/skills/strongman-0.png"
+    },
+    {
+      "id": "strongman-1",
+      "name": "돌부숨",
+      "file": "assets/skills/strongman-1.png"
+    },
+    {
+      "id": "strongman-2",
+      "name": "뿌리박기",
+      "file": "assets/skills/strongman-2.png"
+    },
+    {
+      "id": "strongman-3",
+      "name": "산허물기",
+      "file": "assets/skills/strongman-3.png"
+    },
+    {
+      "id": "spellcaster-0",
+      "name": "화령부",
+      "file": "assets/skills/spellcaster-0.png"
+    },
+    {
+      "id": "spellcaster-1",
+      "name": "뇌격부",
+      "file": "assets/skills/spellcaster-1.png"
+    },
+    {
+      "id": "spellcaster-2",
+      "name": "호신부",
+      "file": "assets/skills/spellcaster-2.png"
+    },
+    {
+      "id": "spellcaster-3",
+      "name": "오행진",
+      "file": "assets/skills/spellcaster-3.png"
+    },
+    {
+      "id": "taoist-0",
+      "name": "화룡부",
+      "file": "assets/skills/taoist-0.png"
+    },
+    {
+      "id": "taoist-1",
+      "name": "빙쇄부",
+      "file": "assets/skills/taoist-1.png"
+    },
+    {
+      "id": "taoist-2",
+      "name": "뇌접부",
+      "file": "assets/skills/taoist-2.png"
+    },
+    {
+      "id": "taoist-3",
+      "name": "오행전환",
+      "file": "assets/skills/taoist-3.png"
+    },
+    {
+      "id": "shaman-0",
+      "name": "혼불쇄도",
+      "file": "assets/skills/shaman-0.png"
+    },
+    {
+      "id": "shaman-1",
+      "name": "범의 습격",
+      "file": "assets/skills/shaman-1.png"
+    },
+    {
+      "id": "shaman-2",
+      "name": "신내림",
+      "file": "assets/skills/shaman-2.png"
+    },
+    {
+      "id": "shaman-3",
+      "name": "합령굿",
+      "file": "assets/skills/shaman-3.png"
+    },
+    {
+      "id": "monk-0",
+      "name": "법력주",
+      "file": "assets/skills/monk-0.png"
+    },
+    {
+      "id": "monk-1",
+      "name": "금강법륜",
+      "file": "assets/skills/monk-1.png"
+    },
+    {
+      "id": "monk-2",
+      "name": "자비회수",
+      "file": "assets/skills/monk-2.png"
+    },
+    {
+      "id": "monk-3",
+      "name": "수호법륜",
+      "file": "assets/skills/monk-3.png"
+    },
+    {
+      "id": "wanderer-0",
+      "name": "빈틈찌르기",
+      "file": "assets/skills/wanderer-0.png"
+    },
+    {
+      "id": "wanderer-1",
+      "name": "비도한쌍",
+      "file": "assets/skills/wanderer-1.png"
+    },
+    {
+      "id": "wanderer-2",
+      "name": "샛길걸음",
+      "file": "assets/skills/wanderer-2.png"
+    },
+    {
+      "id": "wanderer-3",
+      "name": "돌아급습",
+      "file": "assets/skills/wanderer-3.png"
+    },
+    {
+      "id": "righteous-bandit-0",
+      "name": "옆구리쌍아",
+      "file": "assets/skills/righteous-bandit-0.png"
+    },
+    {
+      "id": "righteous-bandit-1",
+      "name": "옷깃낚기",
+      "file": "assets/skills/righteous-bandit-1.png"
+    },
+    {
+      "id": "righteous-bandit-2",
+      "name": "연막묘수",
+      "file": "assets/skills/righteous-bandit-2.png"
+    },
+    {
+      "id": "righteous-bandit-3",
+      "name": "허실교란",
+      "file": "assets/skills/righteous-bandit-3.png"
+    },
+    {
+      "id": "assassin-0",
+      "name": "흑침투척",
+      "file": "assets/skills/assassin-0.png"
+    },
+    {
+      "id": "assassin-1",
+      "name": "산개암기",
+      "file": "assets/skills/assassin-1.png"
+    },
+    {
+      "id": "assassin-2",
+      "name": "잠영교체",
+      "file": "assets/skills/assassin-2.png"
+    },
+    {
+      "id": "assassin-3",
+      "name": "회수살",
+      "file": "assets/skills/assassin-3.png"
+    },
+    {
+      "id": "executioner-0",
+      "name": "난도삼참",
+      "file": "assets/skills/executioner-0.png"
+    },
+    {
+      "id": "executioner-1",
+      "name": "추격참",
+      "file": "assets/skills/executioner-1.png"
+    },
+    {
+      "id": "executioner-2",
+      "name": "핏빛결의",
+      "file": "assets/skills/executioner-2.png"
+    },
+    {
+      "id": "executioner-3",
+      "name": "연쇄참형",
+      "file": "assets/skills/executioner-3.png"
+    },
+    {
+      "id": "musician-0",
+      "name": "장단파",
+      "file": "assets/skills/musician-0.png"
+    },
+    {
+      "id": "musician-1",
+      "name": "엇박울림",
+      "file": "assets/skills/musician-1.png"
+    },
+    {
+      "id": "musician-2",
+      "name": "흥돋우기",
+      "file": "assets/skills/musician-2.png"
+    },
+    {
+      "id": "musician-3",
+      "name": "대합주",
+      "file": "assets/skills/musician-3.png"
+    },
+    {
+      "id": "war-drummer-0",
+      "name": "진군일고",
+      "file": "assets/skills/war-drummer-0.png"
+    },
+    {
+      "id": "war-drummer-1",
+      "name": "쇄진이고",
+      "file": "assets/skills/war-drummer-1.png"
+    },
+    {
+      "id": "war-drummer-2",
+      "name": "호군장단",
+      "file": "assets/skills/war-drummer-2.png"
+    },
+    {
+      "id": "war-drummer-3",
+      "name": "파군삼고",
+      "file": "assets/skills/war-drummer-3.png"
+    },
+    {
+      "id": "geomungo-0",
+      "name": "청현관통",
+      "file": "assets/skills/geomungo-0.png"
+    },
+    {
+      "id": "geomungo-1",
+      "name": "현묶기",
+      "file": "assets/skills/geomungo-1.png"
+    },
+    {
+      "id": "geomungo-2",
+      "name": "잔향연주",
+      "file": "assets/skills/geomungo-2.png"
+    },
+    {
+      "id": "geomungo-3",
+      "name": "공명붕주",
+      "file": "assets/skills/geomungo-3.png"
+    },
+    {
+      "id": "janggu-0",
+      "name": "채편딛기",
+      "file": "assets/skills/janggu-0.png"
+    },
+    {
+      "id": "janggu-1",
+      "name": "궁편돌기",
+      "file": "assets/skills/janggu-1.png"
+    },
+    {
+      "id": "janggu-2",
+      "name": "잇는장단",
+      "file": "assets/skills/janggu-2.png"
+    },
+    {
+      "id": "janggu-3",
+      "name": "신명풀이",
+      "file": "assets/skills/janggu-3.png"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+/* Information stays readable without adding another permanent HUD panel. */
+.battle-ui #hudMenuSheet #skillBookOpen,.battle-ui #hudMenuSheet #statsOpen{display:none!important}
+.battle-ui #nav{grid-template-columns:repeat(3,minmax(0,1fr))}
+#portrait[role=button]{cursor:pointer}#portrait[role=button]:focus-visible{outline:2px solid #f2d391;outline-offset:4px}
+.menuTabs{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.menuTabs button{min-height:42px}
+.characterSkills{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:12px 0}
+.characterSkills button{display:grid;grid-template-columns:38px minmax(0,1fr);text-align:left;align-items:center;column-gap:8px;padding:8px!important;min-height:66px;background:#fff9e8!important;color:#4e4534!important;border:1px solid #cdbb90!important;border-radius:10px}
+.characterSkills img{width:38px;height:38px;image-rendering:pixelated;grid-row:span 2}.characterSkills b{font-size:12px;line-height:1.3}.characterSkills small{font-size:10px;line-height:1.4;color:#79684b}.characterSkills button[aria-selected=true]{background:#e4ebcb!important;border:2px solid #63805b!important;box-shadow:inset 3px 0 #63805b}
+.characterSkillDemo{border:1px solid #cdbb90;border-radius:12px;overflow:hidden;background:#fff9e9}.characterSkillDemo>img{display:block;width:100%;max-height:220px;object-fit:contain;image-rendering:pixelated;background:#23392c}.characterSkillDemo>div{padding:12px}.characterSkillDemo small{font-size:11px;color:#7c643e}.characterSkillDemo h3{margin:5px 0;font-size:17px}.characterSkillDemo p{font-size:12px;line-height:1.65;margin:0;color:#544c3b}
+.battle-ui .skilltitle{font-size:11px!important;font-weight:700;background:#172c25d9;border-radius:5px;padding:1px 4px;white-space:nowrap;bottom:-20px;line-height:15px;text-shadow:none}
+.skillRole{position:absolute;left:50%;bottom:1px;transform:translateX(-50%);font-style:normal;font-size:8px;line-height:11px;white-space:nowrap;background:#152b25e8;color:#f4ecd0;padding:0 3px;border-radius:4px;pointer-events:none}
+.battle-ui .skillkey[data-ultimate=true]{border-color:#f4cb6b;box-shadow:0 0 0 2px #8a582e,inset 0 0 0 2px #ffe1a0,0 3px 6px #10291f66}.skillkey[data-ultimate=true] .skillRole{color:#ffda87}
+.sgDelta{display:flex;flex-wrap:wrap;gap:5px 12px}.sgDelta span{white-space:nowrap}.sgDown{color:#ffb5a7!important}
+#panel[data-menu=raid] #raidart{display:block;width:100%;height:auto;aspect-ratio:448/220;image-rendering:pixelated;border-radius:12px;background:#9aa476}
+.raidIdentity small{font-size:11px;color:#8a6342}.raidIdentity h3{margin:5px 0;font-size:22px}.raidIdentity p{font-size:13px;line-height:1.6}.raidFacts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:15px 0}.raidFacts span{padding:10px;background:#eee4cb;border-radius:9px}.raidFacts small,.raidFacts b{display:block}.raidFacts small{font-size:10px;color:#7b6a4c}.raidFacts b{font-size:14px;margin-top:4px}.raidControlNote{font-size:11px!important;color:#796c50!important;line-height:1.5}
+#pcCombatHints{display:none;pointer-events:none}
+@media(min-width:850px){body.pc-controls #touchpad{display:none!important}body.pc-controls #pcCombatHints{display:flex;position:absolute;left:26px;bottom:24px;gap:16px;color:#e5e5cd;font-size:11px;padding:10px 14px;background:#18372bdc;border:1px solid #82916d77;border-radius:10px}#pcCombatHints b{color:#f1d697;font-size:10px}body.pc-controls #combatpad{right:26px;bottom:28px}#panel[data-menu=jobs] .characterSkillDemo{display:grid;grid-template-columns:1fr 1fr;align-items:center}#panel[data-menu=jobs] .characterSkillDemo>img{height:220px}#panel[data-menu=jobs] .characterSkills{grid-template-columns:repeat(4,minmax(0,1fr))}#panel[data-menu=jobs] .characterSkills button{grid-template-columns:1fr;text-align:center}#panel[data-menu=jobs] .characterSkills img{margin:auto;grid-row:auto}}
+@media(max-width:360px){.characterSkills b{font-size:11px}.characterSkills button{padding:6px!important;column-gap:5px}.characterSkills img{width:32px;height:32px}.characterSkills{gap:5px}.battle-ui .skilltitle{font-size:10px!important}.characterSkillDemo>img{max-height:170px}}
+#panel[data-character-view=skills] .jobAction,#panel[data-character-view=stats] .jobAction{display:none!important}
+#panel[data-character-view=skills] .jobHero,#panel[data-character-view=stats] .jobHero{padding:9px 12px!important;margin-bottom:8px!important;gap:12px}
+#panel[data-character-view=skills] #jobHeroCanvas,#panel[data-character-view=stats] #jobHeroCanvas{width:64px!important;height:64px!important}
+#panel[data-character-view=skills] .jobHero h3,#panel[data-character-view=stats] .jobHero h3{font-size:19px}
+#panel[data-character-view=skills] .jobHero p,#panel[data-character-view=stats] .jobHero p,#panel[data-character-view=skills] .currentJob,#panel[data-character-view=stats] .currentJob{display:none}
+#panel[data-character-view=skills] .menuTabs,#panel[data-character-view=stats] .menuTabs{margin-bottom:5px}
+#panel[data-character-view=skills] .jobBody{padding-bottom:10px}
+#panel[data-menu=raid] .raidIdentity small,#panel[data-menu=raid] .raidFacts small{color:#786243!important}

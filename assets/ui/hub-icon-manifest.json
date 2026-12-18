@@ -1,0 +1,23 @@
+{
+  "source": "source/hub-icons-concept.png",
+  "layout": "4x4",
+  "icons": [
+    "town",
+    "scenario",
+    "hunt",
+    "raid",
+    "character",
+    "equipment",
+    "skills",
+    "stats",
+    "mail",
+    "missions",
+    "attendance",
+    "settings",
+    "potion",
+    "gold",
+    "sound",
+    "gift"
+  ],
+  "size": 96
+}

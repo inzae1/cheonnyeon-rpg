@@ -1,0 +1,39 @@
+{
+  "checks": [
+    {
+      "name": "guest-create-customize-intro-town",
+      "pass": true
+    },
+    {
+      "name": "reload-preserves-character-and-appearance",
+      "pass": true
+    },
+    {
+      "name": "duplicate-name-and-independent-slots",
+      "pass": true
+    },
+    {
+      "name": "level10-promotion-unlocks-skills",
+      "pass": true
+    },
+    {
+      "name": "legacy-lv62-shaman-preserved",
+      "pass": true
+    },
+    {
+      "name": "google-verifier-signature-audience-issuer-expiry-nonce",
+      "pass": true,
+      "method": "Synthetic RSA keys; not a real Google account sign-in."
+    },
+    {
+      "name": "google-guest-slot-isolation-after-reload",
+      "pass": true
+    },
+    {
+      "name": "save-export-import-and-invalid-file-preservation",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "method": "Actual standalone; isolated browser saves; no real user storage or Google sign-in used."
+}
