@@ -1,0 +1,9 @@
+{
+  "clientOriginRegistered": true,
+  "actualGoogleAccountSelection": "completed",
+  "callbackSignatureVerification": "passed",
+  "destination": "character-creation",
+  "testCharacterCreatedInUserAccount": false,
+  "cloudClientSettingsChanged": false,
+  "cloudSave": false
+}

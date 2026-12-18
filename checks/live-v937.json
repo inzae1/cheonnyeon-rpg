@@ -1,0 +1,16 @@
+{
+  "data": {
+    "mode": "town",
+    "name": "웹검증자",
+    "level": 1,
+    "novice": true,
+    "paused": false,
+    "googleReady": true,
+    "classes": 32,
+    "maps": 17
+  },
+  "bootSeconds": 6.325,
+  "googleButtonText": "Google 계정으로 로그인",
+  "errors": [],
+  "failedRequests": []
+}

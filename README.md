@@ -10,9 +10,9 @@ https://inzae1.github.io/cheonnyeon-rpg/
 캐릭터는 저장 영역당 3명입니다. 기존 v9.36 이하 캐릭터는 게스트 슬롯으로 가져오며 원본 백업을 남깁니다.
 설정 → 캐릭터 선택으로 돌아가 다른 캐릭터를 선택하거나 생성합니다.
 
-## Google 로그인 설정 (필수)
+## Google 로그인 연결
 제공받은 공개 웹 클라이언트 ID를 google-config.js에 적용했습니다. 비밀키는 사용하지 않습니다.
-Google Cloud Console → Google Auth Platform → 클라이언트 → 해당 웹 클라이언트의 **승인된 JavaScript 원본**에 다음을 추가해야 합니다.
+Google Cloud Console에서 제공된 웹 클라이언트의 **승인된 JavaScript 원본**에 아래 주소가 이미 등록되어 있음을 확인했습니다. 게시 사이트에서 실제 Google 계정 선택 → 서명 검증 → 캐릭터 생성 화면 진입도 확인했습니다. 다른 도메인으로 이전할 때는 새 원본 등록이 필요합니다.
 
 https://inzae1.github.io
 
