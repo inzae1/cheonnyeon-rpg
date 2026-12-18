@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "Two-step creation, palette persistence, intro and town entry",
+    "Saved character preserved after reload; in-game menu and skill-preview navigation",
+    "320px creation without horizontal overflow",
+    "Legacy Lv62 shaman and PC keyboard layout retained"
+  ],
+  "errors": [],
+  "counts": {
+    "maps": 17,
+    "classes": 32
+  },
+  "method": "Actual standalone in isolated browser saves; mobile 390/320 and desktop 1440. No actual user saves touched."
+}

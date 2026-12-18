@@ -19,8 +19,11 @@ h=h.replace('<link rel="stylesheet" href="gear-simple.css">','<style>'+(p/'gear-
 h=h.replace('<link rel="stylesheet" href="ux-polish.css">','<style>'+(p/'ux-polish.css').read_text()+'</style>')
 h=h.replace('<link rel="stylesheet" href="entry.css">','<style>'+(p/'entry.css').read_text()+'</style>')
 h=h.replace('<link rel="stylesheet" href="haedong-ui.css">','<style>'+(p/'haedong-ui.css').read_text()+'</style>')
+h=h.replace('<link rel="stylesheet" href="haedong-motion.css">','<style>'+(p/'haedong-motion.css').read_text()+'</style>')
 for src in re.findall(r'<script src="([^"]+)"></script>',h):
  text=(p/src).read_text()
+ if src=='haedong-motion.js':
+  text=text.replace("function hdLogoURL(){return 'assets/haedong/wordmark.png'}",'function hdLogoURL(){return '+repr(uri(p/'assets/haedong/wordmark.png'))+'}')
  if src=='haedong-ui.js':
   text=text.replace("function haedongSceneURL(){return 'assets/haedong/gate-dawn.png'}",'function haedongSceneURL(){return '+repr(uri(p/'assets/haedong/gate-dawn.png'))+'}')
  if src=='battle-polish.js':
@@ -87,4 +90,4 @@ for src in set(re.findall(r'src="(assets/ui/[^"]+)"',h)):
  h=h.replace('src="'+src+'"','src="'+uri(p/src)+'"')
 for src in set(re.findall(r"url\(['\"]?(assets/ui/[^)'\"]+)['\"]?\)",h)):
  h=h.replace(src,uri(p/src))
-p.joinpath('haedong-v0-9-38.html').write_text(h)
+p.joinpath('haedong-v0-9-39.html').write_text(h)
