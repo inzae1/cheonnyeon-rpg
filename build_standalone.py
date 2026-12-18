@@ -18,8 +18,11 @@ h=h.replace('<link rel="stylesheet" href="gear-manage.css">','<style>'+(p/'gear-
 h=h.replace('<link rel="stylesheet" href="gear-simple.css">','<style>'+(p/'gear-simple.css').read_text()+'</style>')
 h=h.replace('<link rel="stylesheet" href="ux-polish.css">','<style>'+(p/'ux-polish.css').read_text()+'</style>')
 h=h.replace('<link rel="stylesheet" href="entry.css">','<style>'+(p/'entry.css').read_text()+'</style>')
+h=h.replace('<link rel="stylesheet" href="haedong-ui.css">','<style>'+(p/'haedong-ui.css').read_text()+'</style>')
 for src in re.findall(r'<script src="([^"]+)"></script>',h):
  text=(p/src).read_text()
+ if src=='haedong-ui.js':
+  text=text.replace("function haedongSceneURL(){return 'assets/haedong/gate-dawn.png'}",'function haedongSceneURL(){return '+repr(uri(p/'assets/haedong/gate-dawn.png'))+'}')
  if src=='battle-polish.js':
   import json
   weapons={f.stem:uri(f) for f in (p/'assets/weapons').glob('*.svg')}
@@ -84,4 +87,4 @@ for src in set(re.findall(r'src="(assets/ui/[^"]+)"',h)):
  h=h.replace('src="'+src+'"','src="'+uri(p/src)+'"')
 for src in set(re.findall(r"url\(['\"]?(assets/ui/[^)'\"]+)['\"]?\)",h)):
  h=h.replace(src,uri(p/src))
-p.joinpath('cheonnyeon-v9-37.html').write_text(h)
+p.joinpath('haedong-v0-9-38.html').write_text(h)

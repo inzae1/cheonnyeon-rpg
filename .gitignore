@@ -1,7 +1,10 @@
 cheonnyeon-v*.html
+haedong-v*.html
 *-source.zip
+ui-check-*/
+entry-check-*/
 __pycache__/
 node_modules/
 .DS_Store
 .env*
-! .env.example
+!.env.example
